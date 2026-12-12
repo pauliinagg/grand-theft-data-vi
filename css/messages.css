@@ -1,0 +1,17 @@
+/* 19.19.B — Mensajes Vice City */
+[data-app="mensajes"] .app-icono,#btn-telefono{position:relative}
+.gtd-msg-badge{position:absolute;top:-5px;right:-5px;min-width:21px;height:21px;padding:0 4px;display:grid;place-items:center;border-radius:20px;background:#e11d48;color:white;font:700 12px/1 system-ui;border:2px solid #160c20;z-index:2}
+.gtd-msg-toast{position:fixed;top:calc(var(--gtd-hud-height,80px) + 12px);right:16px;max-width:calc(100vw - 32px);z-index:10000;background:#20112e;color:#fff;border:1px solid #ff329d;border-radius:14px;padding:16px;box-shadow:0 8px 32px #0009;cursor:pointer;font:700 14px system-ui;animation:gtd-msg-in .25s ease-out}
+@keyframes gtd-msg-in{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}
+.gtd-chat-contact{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#21152e;color:#fff;border:1px solid #ffffff20;border-radius:14px;padding:12px;margin-bottom:10px;cursor:pointer}
+.gtd-chat-contact:disabled{opacity:.45;cursor:default}
+.gtd-chat-contact img,.gtd-chat-header img{width:48px;height:48px;object-fit:cover;border-radius:50%;border:1px solid #ff329d}
+.gtd-chat-contact span{flex:1;min-width:0}.gtd-chat-contact small,.gtd-chat-header small{display:block;color:#c9bdd6;margin-top:4px}.gtd-chat-contact small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gtd-chat-contact b{background:#e11d48;border-radius:20px;padding:5px 9px}
+.gtd-chat-header{display:flex;align-items:center;gap:12px;padding:12px;border-bottom:1px solid #ffffff20}.gtd-chat-history{display:grid;gap:14px;padding:20px 4px}.gtd-chat-bubble{background:#30203f;color:#fff;border:1px solid #ffffff15;border-radius:4px 16px 16px 16px;padding:14px;max-width:94%;line-height:1.55;font-size:14px}
+@media(prefers-reduced-motion:reduce){.gtd-msg-toast{animation:none}}
+.gtd-msg-priority{position:fixed;inset:0;margin:auto;width:min(480px,calc(100vw - 32px));max-height:90dvh;overflow:auto;padding:28px;box-sizing:border-box;background:#170d25;color:#fff;border:1px solid #ff329d;border-radius:24px;text-align:center;box-shadow:0 0 50px #ff329d44;animation:gtd-msg-in .3s ease-out}
+.gtd-msg-priority::backdrop{background:#090510c9;backdrop-filter:blur(5px)}
+.gtd-priority-label{color:#ff75bd;font-weight:800;letter-spacing:.16em;margin-bottom:18px;font-size:13px}
+.gtd-msg-priority img{width:100px;height:100px;object-fit:cover;border-radius:50%;border:2px solid #ff329d}
+.gtd-msg-priority h2{font-size:30px;margin:12px 0 4px}.gtd-msg-priority p{color:#c9bdd6;margin:0}.gtd-msg-priority blockquote{margin:20px 0;padding:16px;background:#30203f;border-radius:14px;line-height:1.55;text-align:left}.gtd-msg-priority button{width:100%}
+@media(prefers-reduced-motion:reduce){.gtd-msg-priority{animation:none}}
