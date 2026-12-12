@@ -149,8 +149,8 @@
 .ve-adquisicion,
 .ve-certificado {
 
-    background: #f5efe3;
-    color: #242a24;
+    background: #211c16;
+    color: #f1e8d8;
 
     border: 1px solid #c6a66b;
     border-radius: 10px;
@@ -223,7 +223,7 @@
 .ve-adquisicion .ve-exclusivo,
 .ve-certificado .ve-exclusivo {
 
-    color: #806334;
+    color: #d8b77c;
 }
 
 .ve-presentacion h2,
@@ -233,7 +233,7 @@
     font-family: Georgia, serif;
     font-weight: normal;
 
-    color: #17251d;
+    color: #f2e5ce;
 }
 
 .ve-presentacion h2 {
@@ -243,7 +243,7 @@
 
 .ve-presentacion p {
 
-    color: #6b7068;
+    color: #c3baaa;
     font-size: 13px;
 }
 
@@ -300,7 +300,7 @@
 
 .ve-vehiculo-info > small {
 
-    color: #806334;
+    color: #d8b77c;
 
     font-size: 12px;
     letter-spacing: 4px;
@@ -319,7 +319,7 @@
 
     margin-bottom: 20px;
 
-    color: #806334;
+    color: #d8b77c;
 
     font-size: 23px;
     font-weight: bold;
@@ -341,12 +341,12 @@
 
 .ve-ficha span {
 
-    color: #62685f;
+    color: #c3baaa;
 }
 
 .ve-ficha strong {
 
-    color: #17251d;
+    color: #f2e5ce;
 }
 
 .ve-color-negro {
@@ -369,8 +369,8 @@
 
     padding: 18px;
 
-    background: #e8ddc8;
-    color: #806334;
+    background: #35291c;
+    color: #d8b77c;
 
     text-align: center;
 
@@ -381,8 +381,8 @@
 
 .ve-pendiente.verificado {
 
-    background: #dce8d9;
-    color: #245c35;
+    background: #193a2b;
+    color: #a7f3d0;
 }
 
 
@@ -533,7 +533,7 @@
     border: 2px solid #806334;
     border-radius: 50%;
 
-    color: #806334;
+    color: #d8b77c;
 
     font-size: 35px;
 }
@@ -545,7 +545,7 @@
 
 .ve-certificado p {
 
-    color: #62685f;
+    color: #c3baaa;
 
     font-family: Georgia, serif;
     line-height: 1.8;
@@ -573,7 +573,7 @@
 
     margin-bottom: 10px;
 
-    color: #806334;
+    color: #d8b77c;
 
     font-size: 9px;
     letter-spacing: 1px;
@@ -581,7 +581,7 @@
 
 .ve-certificado-datos strong {
 
-    color: #17251d;
+    color: #f2e5ce;
 
     font-size: 13px;
 }
@@ -590,7 +590,7 @@
 
     margin: 30px 0 15px;
 
-    color: #806334;
+    color: #d8b77c;
 
     font-family: "Snell Roundhand", cursive;
     font-size: 42px;
@@ -599,7 +599,7 @@
 
 .ve-certificado > small {
 
-    color: #806334;
+    color: #d8b77c;
 
     font-size: 9px;
     letter-spacing: 2px;
@@ -624,12 +624,12 @@
 
     overflow: hidden;
 
-    background: #f5efe3;
+    background: #211c16;
 
     border: 1px solid #c6a66b;
     border-radius: 6px;
 
-    color: #17251d;
+    color: #f2e5ce;
 }
 
 .ve-garaje-coche img {
@@ -650,7 +650,7 @@
 
 .ve-garaje-coche small {
 
-    color: #806334;
+    color: #d8b77c;
 
     font-size: 10px;
     letter-spacing: 2px;
@@ -660,7 +660,7 @@
 
     margin: 8px 0;
 
-    color: #17251d;
+    color: #f2e5ce;
 
     font-family: Georgia, serif;
     font-size: 21px;
@@ -672,14 +672,14 @@
 
     margin: 10px 0;
 
-    color: #62685f;
+    color: #c3baaa;
 
     font-size: 11px;
 }
 
 .ve-garaje-coche strong {
 
-    color: #806334;
+    color: #d8b77c;
 
     font-size: 18px;
 }
@@ -1423,8 +1423,8 @@
 .realestate-cartera,
 .realestate-verificacion {
     margin: 25px 0;
-    background: #faf9f5;
-    color: #233746;
+    background: #171715;
+    color: #e7e2d9;
     border: 1px solid #d5c9b3;
     border-radius: 9px;
     overflow: hidden;
@@ -1437,7 +1437,7 @@
     flex-wrap: wrap;
     gap: 15px;
     padding: 22px;
-    background: #ffffff;
+    background: #24221e;
     border-bottom: 1px solid #e5dfd4;
 }
 
@@ -1454,7 +1454,7 @@
 
 .realestate-header strong {
     display: block;
-    color: #19394c;
+    color: #f2dfbb;
     font-family: Georgia, serif;
     font-size: 17px;
     letter-spacing: 2px;
@@ -1463,14 +1463,14 @@
 .realestate-header small {
     display: block;
     margin-top: 6px;
-    color: #86745a;
+    color: #d0b58a;
     font-size: 9px;
     letter-spacing: 1px;
 }
 
 .realestate-header > span {
     margin-left: auto;
-    color: #86745a;
+    color: #d0b58a;
     font-size: 9px;
     letter-spacing: 2px;
 }
@@ -1538,8 +1538,8 @@
     right: 20px;
     z-index: 1;
     padding: 10px 15px;
-    background: #ffffffed;
-    color: #19394c;
+    background: #24221eed;
+    color: #f2dfbb;
     font-size: 10px;
     letter-spacing: 2px;
 }
@@ -1554,20 +1554,20 @@
     flex-wrap: wrap;
     gap: 15px;
     padding: 25px;
-    background: #ffffff;
+    background: #24221e;
     border-bottom: 1px solid #e5dfd4;
 }
 
 .realestate-precio small {
     display: block;
     margin-bottom: 10px;
-    color: #86745a;
+    color: #d0b58a;
     font-size: 10px;
     letter-spacing: 2px;
 }
 
 .realestate-precio strong {
-    color: #19394c;
+    color: #f2dfbb;
     font-family: Georgia, serif;
     font-size: 36px;
     font-weight: normal;
@@ -1575,8 +1575,8 @@
 
 .realestate-estado {
     padding: 12px 15px;
-    background: #f0e5cf;
-    color: #795b27;
+    background: #382e20;
+    color: #e8c98c;
     border: 1px solid #d5c9b3;
     font-size: 10px;
     font-weight: bold;
@@ -1584,8 +1584,8 @@
 }
 
 .realestate-estado.disponible {
-    background: #dcece3;
-    color: #286044;
+    background: #193a2b;
+    color: #a7f3d0;
     border-color: #9abfa9;
 }
 
@@ -1593,7 +1593,7 @@
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     padding: 20px;
-    background: #f1eee6;
+    background: #2a2823;
 }
 
 .realestate-caracteristicas article {
@@ -1614,14 +1614,14 @@
 
 .realestate-caracteristicas strong {
     display: block;
-    color: #19394c;
+    color: #f2dfbb;
     font-size: 13px;
 }
 
 .realestate-caracteristicas small {
     display: block;
     margin-top: 8px;
-    color: #786e5e;
+    color: #c3baaa;
     font-size: 10px;
 }
 
@@ -1632,7 +1632,7 @@
 .realestate-descripcion h3,
 .realestate-operaciones h3,
 .realestate-cartera h2 {
-    color: #19394c;
+    color: #f2dfbb;
     font-family: Georgia, serif;
     font-size: 28px;
     font-weight: normal;
@@ -1640,7 +1640,7 @@
 
 .realestate-descripcion p,
 .realestate-operaciones p {
-    color: #59666e;
+    color: #c3c6c5;
     font-size: 14px;
     line-height: 1.8;
 }
@@ -1656,7 +1656,7 @@
 
 .realestate-etiqueta {
     display: block;
-    color: #86745a;
+    color: #d0b58a;
     font-size: 10px;
     font-weight: bold;
     letter-spacing: 3px;
@@ -1682,7 +1682,7 @@
 }
 
 .realestate-paso small {
-    color: #86745a;
+    color: #d0b58a;
     font-size: 10px;
     letter-spacing: 2px;
 }
@@ -1694,7 +1694,7 @@
 
 .realestate-datos {
     padding: 15px;
-    background: #ffffff;
+    background: #24221e;
     border: 1px solid #e5dfd4;
     border-radius: 5px;
 }
@@ -1714,11 +1714,11 @@
 }
 
 .realestate-datos code {
-    color: #86745a;
+    color: #d0b58a;
 }
 
 .realestate-datos strong {
-    color: #19394c;
+    color: #f2dfbb;
 }
 
 .realestate-transicion {
@@ -1732,32 +1732,32 @@
 
 .realestate-transicion span {
     padding: 15px;
-    background: #f0e5cf;
-    color: #795b27;
+    background: #382e20;
+    color: #e8c98c;
     border-radius: 4px;
     font-size: 13px;
     font-weight: bold;
 }
 
 .realestate-transicion span:last-child {
-    background: #dcece3;
-    color: #286044;
+    background: #193a2b;
+    color: #a7f3d0;
 }
 
 .realestate-transicion > strong {
-    color: #86745a;
+    color: #d0b58a;
     font-size: 25px;
 }
 
 .realestate-nota {
     margin: 25px 0;
     padding: 20px;
-    background: #e8eff3;
+    background: #1d3035;
     border-left: 4px solid #19394c;
 }
 
 .realestate-nota strong {
-    color: #19394c;
+    color: #f2dfbb;
 }
 
 .realestate-nota p {
@@ -1784,7 +1784,7 @@
 
 .realestate-boton-secundario {
     background: transparent;
-    color: #19394c;
+    color: #f2dfbb;
 }
 
 .realestate-boton:hover {
@@ -1792,7 +1792,7 @@
 }
 
 .realestate-boton-secundario:hover {
-    background: #e8eff3;
+    background: #1d3035;
 }
 
 .realestate-boton:focus-visible,
@@ -1819,26 +1819,26 @@
     margin: 25px auto;
     border: 2px solid #86745a;
     border-radius: 50%;
-    color: #86745a;
+    color: #d0b58a;
     font-size: 32px;
 }
 
 .realestate-contrato h2 {
-    color: #19394c;
+    color: #f2dfbb;
     font-family: Georgia, serif;
     font-size: 32px;
     font-weight: normal;
 }
 
 .realestate-contrato > small {
-    color: #86745a;
+    color: #d0b58a;
     font-size: 10px;
     letter-spacing: 2px;
 }
 
 .realestate-contrato > p {
     margin: 25px 0;
-    color: #59666e;
+    color: #c3c6c5;
     font-family: Georgia, serif;
     line-height: 1.8;
 }
@@ -1859,16 +1859,16 @@
 }
 
 .realestate-contrato-datos span {
-    color: #786e5e;
+    color: #c3baaa;
 }
 
 .realestate-contrato-datos strong {
-    color: #19394c;
+    color: #f2dfbb;
 }
 
 .realestate-firma {
     margin: 30px 0 15px;
-    color: #86745a;
+    color: #d0b58a;
     font-family: "Snell Roundhand", cursive;
     font-size: 45px;
     font-style: italic;
@@ -1886,7 +1886,7 @@
 
 .realestate-kpis article {
     padding: 20px 15px;
-    background: #ffffff;
+    background: #24221e;
     border: 1px solid #d5c9b3;
     border-top: 3px solid #19394c;
 }
@@ -1894,13 +1894,13 @@
 .realestate-kpis small {
     display: block;
     margin-bottom: 15px;
-    color: #86745a;
+    color: #d0b58a;
     font-size: 9px;
     letter-spacing: 1px;
 }
 
 .realestate-kpis strong {
-    color: #19394c;
+    color: #f2dfbb;
     font-family: Georgia, serif;
     font-size: clamp(20px, 4vw, 32px);
     font-weight: normal;
@@ -1912,7 +1912,7 @@
     grid-template-columns: 1fr 1fr;
     overflow: hidden;
     margin: 20px 0;
-    background: #ffffff;
+    background: #24221e;
     border: 1px solid #d5c9b3;
     border-radius: 5px;
 }
@@ -1930,13 +1930,13 @@
 }
 
 .realestate-listado small {
-    color: #86745a;
+    color: #d0b58a;
     font-size: 10px;
     letter-spacing: 2px;
 }
 
 .realestate-listado h3 {
-    color: #19394c;
+    color: #f2dfbb;
     font-family: Georgia, serif;
     font-size: 25px;
     font-weight: normal;
@@ -1945,21 +1945,21 @@
 .realestate-listado strong {
     display: block;
     margin-bottom: 20px;
-    color: #19394c;
+    color: #f2dfbb;
     font-size: 22px;
 }
 
 .realestate-alquiler {
     display: inline-block;
     padding: 10px 15px;
-    background: #dcece3;
-    color: #286044;
+    background: #193a2b;
+    color: #a7f3d0;
     font-size: 12px;
     font-weight: bold;
 }
 
 .realestate-cartera > p {
-    color: #786e5e;
+    color: #c3baaa;
     font-size: 11px;
 }
 
@@ -1967,7 +1967,7 @@
 /* VERIFICACION EDUCATIVA */
 
 .realestate-verificacion h3 {
-    color: #19394c;
+    color: #f2dfbb;
     font-family: Georgia, serif;
     font-size: 25px;
     font-weight: normal;
@@ -1987,19 +1987,19 @@
     flex-shrink: 0;
     width: 35px;
     height: 35px;
-    background: #dcece3;
-    color: #286044;
+    background: #193a2b;
+    color: #a7f3d0;
     border-radius: 50%;
     font-size: 18px;
 }
 
 .realestate-verificacion strong {
-    color: #19394c;
+    color: #f2dfbb;
 }
 
 .realestate-verificacion p {
     margin: 6px 0 0;
-    color: #59666e;
+    color: #c3c6c5;
     font-size: 12px;
 }
 

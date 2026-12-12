@@ -700,7 +700,9 @@ const Integration = {
                 !Array.isArray(p[campo]) ||
                 p[campo].length > 100 ||
                 !p[campo].every(
-                    valor => typeof valor === "string"
+                    valor => campo === "leccionesCompletadas"
+                        ? Number.isInteger(valor) && valor >= 1 && valor <= 15
+                        : typeof valor === "string"
                 )
             ) {
 

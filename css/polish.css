@@ -1,0 +1,28 @@
+/* 19.19 — Interfaz y escenarios */
+.telefono { inset: 0; margin: auto; box-sizing: border-box; width: min(460px, 94vw); height: min(790px, 94dvh); max-height: 94dvh; padding: 20px 20px 40px; }
+.telefono::backdrop { background: #080411b8; backdrop-filter: blur(6px); }
+#telefono-app-contenido { font-size: 15px; }
+.telefono-apps { gap: 18px; }
+.telefono-apps .app-icono { width: 64px; height: 64px; font-size: 28px; }
+.telefono-apps small { font-size: 12px; }
+#mision-siguiente { display: block; margin-top: 24px; }
+.pantalla-mapa { padding-top: calc(var(--gtd-hud-height, 80px) + 10px); }
+@media (min-width: 769px) and (min-height: 620px) {
+ .pantalla-mapa:not([hidden]) { height: 100dvh; min-height: 0; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, 300px); grid-template-rows: auto minmax(0,1fr) auto; gap: 10px 24px; padding-bottom: 12px; align-items: center; }
+ .mapa-cabecera { grid-column: 1 / -1; }
+ .mapa-cabecera h1 { font-size: clamp(24px, 3.5vh, 38px); margin: 3px 0; }
+ .mapa-cabecera p { margin: 3px 0; }
+ .mapa-contenedor { grid-column: 1; grid-row: 2; width: min(100%, calc(var(--gtd-map-height, 400px) * 1672 / 941)); margin: 0 auto; }
+ .mapa-mision-activa { grid-column: 2; grid-row: 2; margin: 0; width: 100%; box-sizing: border-box; }
+ .leyenda-estados { grid-column: 1; grid-row: 3; margin: 0; gap: 12px; }
+ #btn-regresar-apartamento { grid-column: 2; grid-row: 3; margin: 0; width: 100%; }
+}
+.escenario-localizacion { isolation: isolate; overflow: hidden; }
+.gtd-personaje { position: absolute; right: 3%; bottom: 0; height: min(80dvh, 900px); width: min(49%, 680px); object-fit: contain; object-position: bottom center; z-index: -1; pointer-events: none; filter: drop-shadow(0 10px 22px #0009); }
+.escenario-localizacion.con-personaje .dialogo { width: min(52%, 580px); }
+@media (max-width: 768px) {
+ .telefono { padding: 16px 14px 35px; }
+ .gtd-personaje { height: 53dvh; width: 70%; right: 0; bottom: auto; top: 100px; }
+ .escenario-localizacion.con-personaje { padding-top: max(45dvh, 170px); }
+ .escenario-localizacion.con-personaje .dialogo { width: 100%; }
+}

@@ -521,6 +521,10 @@ document.getElementById("telefono-inicio")
 document.getElementById("telefono-atras")
     .addEventListener("click", () => {
 
+        if (Phone.aplicacionActual === "sqlpedia") {
+            const volver = Phone.contenido.querySelector("#sqlpedia-volver-unidad, #sqlpedia-volver-inicio");
+            if (volver) { volver.click(); return; }
+        }
         Phone.mostrarInicio();
     });
 

@@ -1335,9 +1335,9 @@
 
     --capital-verde: #047857;
     --capital-oscuro: #102b25;
-    --capital-texto: #172b24;
-    --capital-secundario: #64748b;
-    --capital-borde: #dce5df;
+    --capital-texto: #e2f4eb;
+    --capital-secundario: #a9bdb5;
+    --capital-borde: #304a40;
 
     font-family:
         -apple-system,
@@ -1347,9 +1347,9 @@
 
     color: var(--capital-texto);
 
-    background: #f4f7f5;
+    background: #101d19;
 
-    border: 1px solid #dce5df;
+    border: 1px solid #304a40;
     border-radius: 12px;
 
     overflow: hidden;
@@ -1457,7 +1457,7 @@
 
 .capital-etiqueta {
 
-    color: #047857;
+    color: #6ee7b7;
 
     font-size: 10px;
     font-weight: 700;
@@ -1468,7 +1468,7 @@
 
     margin: 10px 0;
 
-    color: #102b25;
+    color: #d9f5e7;
 
     font-size: clamp(24px, 4vw, 36px);
     font-weight: 700;
@@ -1476,7 +1476,7 @@
 
 .capital-bienvenida p {
 
-    color: #64748b;
+    color: #a9bdb5;
 
     font-size: 14px;
 }
@@ -1488,12 +1488,12 @@
     padding: 8px 12px;
     margin-top: 10px;
 
-    background: #ffffff;
+    background: #182a23;
 
-    border: 1px solid #dce5df;
+    border: 1px solid #304a40;
     border-radius: 5px;
 
-    color: #475569;
+    color: #b8cec4;
 
     font-size: 11px;
 }
@@ -1524,9 +1524,9 @@
 
     padding: 20px;
 
-    background: #ffffff;
+    background: #182a23;
 
-    border: 1px solid #dce5df;
+    border: 1px solid #304a40;
     border-radius: 10px;
 
     box-shadow: 0 4px 12px #102b2508;
@@ -1540,11 +1540,11 @@
     width: 38px;
     height: 38px;
 
-    background: #dcfce7;
+    background: #193d2d;
 
     border-radius: 9px;
 
-    color: #047857;
+    color: #6ee7b7;
 
     font-size: 23px;
     font-weight: bold;
@@ -1552,7 +1552,7 @@
 
 .capital-kpi small {
 
-    color: #64748b;
+    color: #a9bdb5;
 
     font-size: 10px;
     font-weight: bold;
@@ -1561,7 +1561,7 @@
 
 .capital-kpi strong {
 
-    color: #102b25;
+    color: #d9f5e7;
 
     font-size: clamp(19px, 3vw, 30px);
     font-weight: 750;
@@ -1573,7 +1573,7 @@
 
 .capital-kpi-fuente {
 
-    color: #64748b;
+    color: #a9bdb5;
 
     font-size: 10px;
 }
@@ -1582,7 +1582,7 @@
 
     background: #047857;
 
-    border-color: #047857;
+    border-color: #6ee7b7;
 }
 
 .capital-kpi.principal strong {
@@ -1614,12 +1614,12 @@
 
     padding: 12px 15px;
 
-    background: #fff7ed;
+    background: #392719;
 
-    border: 1px solid #fed7aa;
+    border: 1px solid #86542e;
     border-radius: 6px;
 
-    color: #9a3412;
+    color: #fdba74;
 
     font-size: 12px;
 }
@@ -1638,11 +1638,11 @@
 
 .capital-estado.verificado {
 
-    background: #ecfdf5;
+    background: #15382a;
 
     border-color: #a7f3d0;
 
-    color: #065f46;
+    color: #a7f3d0;
 }
 
 .capital-estado.verificado .capital-indicador {
@@ -1657,9 +1657,9 @@
 
     text-align: center;
 
-    background: #ffffff;
+    background: #182a23;
 
-    border: 1px dashed #cbd5e1;
+    border: 1px dashed #4a6358;
     border-radius: 8px;
 }
 
@@ -1670,14 +1670,14 @@
 
 .capital-informe-bloqueado h3 {
 
-    color: #334155;
+    color: #d6e9df;
 
     font-size: 17px;
 }
 
 .capital-informe-bloqueado p {
 
-    color: #64748b;
+    color: #a9bdb5;
 
     font-size: 13px;
 }
@@ -1691,9 +1691,9 @@
 
     padding: 16px 25px;
 
-    background: #e8efeb;
+    background: #1b3028;
 
-    color: #64748b;
+    color: #a9bdb5;
 
     font-size: 9px;
     letter-spacing: 1px;
@@ -1840,7 +1840,7 @@
 
     padding: 30px;
 
-    background: #ffffff;
+    background: #182a23;
 }
 
 .capital-documento-header {
@@ -1858,7 +1858,7 @@
 
 .capital-documento-header small {
 
-    color: #047857;
+    color: #6ee7b7;
 
     font-size: 10px;
     font-weight: bold;
@@ -1869,7 +1869,7 @@
 
     margin: 12px 0;
 
-    color: #102b25;
+    color: #d9f5e7;
 
     font-family: Georgia, serif;
     font-size: 32px;
@@ -1877,7 +1877,7 @@
 
 .capital-documento-header p {
 
-    color: #64748b;
+    color: #a9bdb5;
 
     font-size: 13px;
 }
@@ -1886,12 +1886,12 @@
 
     padding: 10px 14px;
 
-    background: #ecfdf5;
+    background: #15382a;
 
     border: 1px solid #059669;
     border-radius: 4px;
 
-    color: #047857;
+    color: #6ee7b7;
 
     font-size: 10px;
     font-weight: bold;
@@ -1919,7 +1919,7 @@
 
 .capital-documento-meta small {
 
-    color: #64748b;
+    color: #a9bdb5;
 
     font-size: 9px;
     letter-spacing: 1px;
@@ -1927,7 +1927,7 @@
 
 .capital-documento-meta strong {
 
-    color: #334155;
+    color: #d6e9df;
 
     font-size: 12px;
 }
@@ -2001,9 +2001,9 @@
 
     padding: 15px;
 
-    background: #e8efeb;
+    background: #1b3028;
 
-    color: #102b25;
+    color: #d9f5e7;
 
     text-align: left;
 }
@@ -2012,14 +2012,14 @@
 
     padding: 18px 15px;
 
-    border-bottom: 1px solid #dce5df;
+    border-bottom: 1px solid #304a40;
 
-    color: #334155;
+    color: #d6e9df;
 }
 
 .capital-documento-tabla td:last-child {
 
-    color: #047857;
+    color: #6ee7b7;
 
     font-weight: bold;
 
@@ -2030,11 +2030,11 @@
 
     padding: 5px 8px;
 
-    background: #ecfdf5;
+    background: #15382a;
 
     border-radius: 4px;
 
-    color: #047857;
+    color: #6ee7b7;
 }
 
 
@@ -2047,35 +2047,35 @@
 
 .capital-interpretacion h3 {
 
-    color: #102b25;
+    color: #d9f5e7;
 }
 
 .capital-interpretacion p {
 
-    color: #475569;
+    color: #b8cec4;
 
     line-height: 1.8;
 }
 
 .capital-interpretacion strong {
 
-    color: #047857;
+    color: #6ee7b7;
 }
 
 .capital-nota {
 
     padding: 18px;
 
-    background: #f4f7f5;
+    background: #101d19;
 
     border-left: 3px solid #047857;
 
-    color: #475569;
+    color: #b8cec4;
 }
 
 .capital-nota strong {
 
-    color: #047857;
+    color: #6ee7b7;
 
     font-size: 10px;
     letter-spacing: 1px;
@@ -2099,9 +2099,9 @@
     padding-top: 20px;
     margin-top: 30px;
 
-    border-top: 1px solid #dce5df;
+    border-top: 1px solid #304a40;
 
-    color: #64748b;
+    color: #a9bdb5;
 
     font-size: 9px;
     letter-spacing: 1px;
