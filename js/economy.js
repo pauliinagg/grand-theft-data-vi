@@ -414,7 +414,7 @@ const Economy = {
         return `
             <article class="economy-producto">
 
-                ${this.imagen(imagen, nombre)}
+                ${this.imagen(imagen, nombre).replace('class="economy-imagen"', `class="economy-imagen ${nombre.includes("911 GT3") && detalle === "Color registrado: Morado" ? "gtd-porsche-morado" : ""}"`)}
 
                 <div class="economy-producto-info">
 

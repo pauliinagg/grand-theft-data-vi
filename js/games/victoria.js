@@ -1346,17 +1346,7 @@ Object.assign(VictoriaGame, {
                             DESPUÉS · REGISTRO SQL
                         </div>
 
-                        <div
-                            class="customs-acabado-final"
-                            style="--pintura:${colorNuevo}">
-
-                            <span>NEW FINISH</span>
-
-                            <strong>
-                                ${this.escapar(registro.color)}
-                            </strong>
-
-                        </div>
+                        <img src="assets/vehiculos/porsche.png" class="gtd-porsche-morado" alt="Porsche con pintura morada">
 
                         <div class="customs-comparador-info">
 
@@ -2235,7 +2225,7 @@ Object.assign(VictoriaGame, {
                     <img
                         src="${this.escapar(
                             this.imagenesVehiculos[coche.modelo]
-                        )}"
+                        )}" class="${coche.modelo === "911 GT3" && coche.color === "Morado" ? "gtd-porsche-morado" : ""}"
                         alt="${this.escapar(coche.modelo)}">
 
                     <span class="asset-id">

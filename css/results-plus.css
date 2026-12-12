@@ -1,0 +1,11 @@
+.gtd-porsche-morado { filter: hue-rotate(-48deg); }
+.gtd-car-map { margin: 24px 0; padding: 18px; border: 1px solid #38bdf866; border-radius: 16px; background: #101525; color: #e5e7eb; }
+.gtd-car-map h3 { color: #67e8f9; margin: 0 0 10px; }
+.gtd-map-image { position: relative; margin: 16px 0; }
+.gtd-map-image img { display:block; width:100%; border-radius:12px; }
+.gtd-dealer-pin { position:absolute; transform:translate(-50%,-50%); background:#102333; color:#fff; border:2px solid #67e8f9; border-radius:20px; padding:8px; cursor:pointer; font-weight:bold; box-shadow:0 0 14px #00e5ff88; }
+.gtd-dealer-list { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); }
+.gtd-dealer-list article { background:#182338; border:1px solid #38516b; border-radius:10px; padding:12px; }
+.gtd-dealer-list p { margin:8px 0 0; }
+.gtd-review { display:block; margin:24px 0 12px; border:1px solid #67e8f9; background:#142c39; color:#e0faff; }
+.gtd-gym .nombre-punto { opacity:1; }
