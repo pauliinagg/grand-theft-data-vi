@@ -1,0 +1,644 @@
+
+/* ==========================================
+   GRAND THEFT DATA VI
+   TERMINAL SQL
+   ========================================== */
+
+.terminal-sql {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+
+    width: min(1400px, 96vw);
+    height: min(900px, 94dvh);
+    max-width: 96vw;
+    max-height: 94dvh;
+
+    padding: 0;
+
+    background: #100d18;
+    color: #e7e1ef;
+
+    border: 1px solid #7946a0;
+    border-radius: 16px;
+
+    box-shadow:
+        0 0 40px #a855f733,
+        0 20px 80px #000b;
+
+    overflow: auto;
+}
+
+.terminal-sql[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.terminal-sql::backdrop {
+    background: #000c;
+    backdrop-filter: blur(6px);
+}
+
+
+/* CABECERA */
+
+.terminal-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    padding: 20px 25px;
+
+    background: linear-gradient(
+        110deg,
+        #301540,
+        #171222
+    );
+
+    border-bottom: 1px solid #49305d;
+}
+
+.terminal-marca {
+    color: var(--rosa);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.terminal-cabecera h2 {
+    margin: 5px 0;
+    color: white;
+    font-size: 26px;
+}
+
+.terminal-cabecera p {
+    margin: 0;
+    color: #c4b5d5;
+    font-size: 12px;
+}
+
+.terminal-cabecera-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+
+/* ESPACIO DE TRABAJO */
+
+.terminal-workspace {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+
+    flex: 1;
+    min-height: 0;
+}
+
+
+/* EXPLORADOR */
+
+.terminal-sidebar {
+    padding: 20px 15px;
+
+    background: #17121f;
+    border-right: 1px solid #392c47;
+
+    overflow-y: auto;
+}
+
+.terminal-sidebar h3 {
+    color: var(--cian);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.terminal-sidebar h4 {
+    color: #a99bb8;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 25px;
+}
+
+.terminal-conexion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 11px;
+    color: #86efac;
+}
+
+.terminal-led {
+    width: 8px;
+    height: 8px;
+
+    background: #22c55e;
+    border-radius: 50%;
+
+    box-shadow: 0 0 10px #22c55e;
+}
+
+#terminal-base-nombre {
+    font-family: monospace;
+    font-size: 12px;
+    color: #c4b5d5;
+    overflow-wrap: anywhere;
+}
+
+.terminal-tabla-boton {
+    display: block;
+
+    width: 100%;
+    padding: 12px 10px;
+    margin-bottom: 6px;
+
+    background: #241a32;
+    border: 1px solid #392c47;
+    border-radius: 6px;
+
+    color: #e9d5ff;
+    font-family: monospace;
+    font-size: 12px;
+    text-align: left;
+
+    cursor: pointer;
+}
+
+.terminal-tabla-boton:hover,
+.terminal-tabla-boton.activa {
+    border-color: var(--cian);
+    color: var(--cian);
+}
+
+.terminal-tabla-detalle {
+    padding: 10px;
+    margin: 15px 0;
+
+    background: #100d18;
+    border: 1px solid #392c47;
+    border-radius: 8px;
+}
+
+.terminal-tabla-detalle h4 {
+    margin: 0 0 12px;
+    color: var(--cian);
+    overflow-wrap: anywhere;
+}
+
+.terminal-campo {
+    padding: 8px 0;
+
+    border-bottom: 1px solid #30253c;
+
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+.terminal-campo strong {
+    display: block;
+    color: #e9d5ff;
+}
+
+.terminal-campo small {
+    color: #a99bb8;
+}
+
+.terminal-vacio {
+    color: #a99bb8;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* PANEL PRINCIPAL */
+
+.terminal-principal {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    padding: 18px;
+
+    min-width: 0;
+    overflow-y: auto;
+}
+
+.terminal-editor-panel,
+.terminal-resultados-panel {
+    background: #17121f;
+
+    border: 1px solid #392c47;
+    border-radius: 10px;
+
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.terminal-panel-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 15px;
+
+    background: #241a32;
+    border-bottom: 1px solid #392c47;
+}
+
+.terminal-panel-cabecera h3 {
+    margin: 0;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #d8b4fe;
+}
+
+.terminal-panel-cabecera span {
+    color: #a99bb8;
+    font-family: monospace;
+    font-size: 11px;
+}
+
+
+/* EDITOR SQL */
+
+.terminal-editor-contenedor {
+    display: flex;
+    height: 230px;
+
+    background: #090810;
+}
+
+.terminal-lineas {
+    flex-shrink: 0;
+    width: 42px;
+    padding: 15px 8px;
+
+    background: #100d18;
+    color: #756584;
+
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 24px;
+    text-align: right;
+
+    white-space: pre;
+    overflow: hidden;
+    user-select: none;
+}
+
+#terminal-editor {
+    flex: 1;
+    min-width: 0;
+
+    padding: 15px 12px;
+
+    color: #7dd3fc;
+    background: transparent;
+
+    border: none;
+    outline: none;
+
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 24px;
+
+    tab-size: 4;
+    white-space: pre;
+
+    resize: none;
+    overflow: auto;
+}
+
+#terminal-editor::placeholder {
+    color: #756584;
+}
+
+#terminal-editor:focus-visible {
+    box-shadow: inset 0 0 0 1px var(--cian);
+}
+
+.terminal-toolbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    padding: 12px;
+
+    border-top: 1px solid #392c47;
+}
+
+.terminal-toolbar small {
+    margin-left: auto;
+    color: #a99bb8;
+    font-size: 11px;
+}
+
+
+/* BOTONES */
+
+.terminal-boton {
+    padding: 9px 13px;
+
+    background: #30213e;
+    border: 1px solid #5b3b73;
+    border-radius: 6px;
+
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.terminal-boton:hover {
+    border-color: var(--cian);
+}
+
+.terminal-boton.ejecutar {
+    background: #00e5ff;
+    border-color: #00e5ff;
+    color: #09151b;
+}
+
+.terminal-boton.peligro {
+    color: #fda4af;
+    border-color: #783747;
+}
+
+.terminal-boton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.terminal-sql button:focus-visible {
+    outline: 2px solid var(--cian);
+    outline-offset: 3px;
+}
+
+.terminal-sidebar > .terminal-boton {
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+/* ESTADO DE EJECUCION */
+
+.terminal-estado {
+    padding: 12px 15px;
+
+    color: #c4b5d5;
+    background: #1c1725;
+
+    border-bottom: 1px solid #392c47;
+
+    font-family: monospace;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.terminal-estado.exito {
+    color: #86efac;
+    background: #123025;
+}
+
+.terminal-estado.error {
+    color: #fda4af;
+    background: #351923;
+}
+
+
+/* TABLAS DE RESULTADOS */
+
+.terminal-resultados {
+    padding: 15px;
+    min-height: 110px;
+
+    color: #c4b5d5;
+    font-size: 12px;
+}
+
+.terminal-tabla-scroll {
+    width: 100%;
+    max-height: 320px;
+
+    overflow: auto;
+    margin-bottom: 15px;
+
+    border: 1px solid #392c47;
+    border-radius: 6px;
+}
+
+.terminal-tabla-resultados {
+    width: 100%;
+    border-collapse: collapse;
+
+    font-family: monospace;
+    font-size: 12px;
+    text-align: left;
+}
+
+.terminal-tabla-resultados th {
+    position: sticky;
+    top: 0;
+
+    padding: 12px;
+
+    background: #342044;
+    color: #d8b4fe;
+
+    border-bottom: 1px solid #63447c;
+    white-space: nowrap;
+}
+
+.terminal-tabla-resultados td {
+    padding: 10px 12px;
+
+    border-bottom: 1px solid #30253c;
+
+    color: #e7e1ef;
+    white-space: nowrap;
+}
+
+.terminal-tabla-resultados tr:nth-child(even) {
+    background: #20172c;
+}
+
+.terminal-tabla-resultados tr:hover {
+    background: #30213e;
+}
+
+.terminal-null {
+    color: #a99bb8;
+    font-style: italic;
+}
+
+.terminal-resultados h4 {
+    color: var(--cian);
+    margin: 0 0 10px;
+}
+
+
+/* HISTORIAL */
+
+.terminal-historial {
+    padding: 12px 15px;
+
+    background: #17121f;
+    border: 1px solid #392c47;
+    border-radius: 8px;
+
+    flex-shrink: 0;
+}
+
+.terminal-historial summary {
+    color: #d8b4fe;
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.terminal-historial-item {
+    display: block;
+    width: 100%;
+
+    padding: 10px;
+    margin-top: 8px;
+
+    background: #100d18;
+    border: 1px solid #392c47;
+    border-radius: 5px;
+
+    color: #7dd3fc;
+    font-family: monospace;
+    font-size: 11px;
+    text-align: left;
+
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+
+/* PIE */
+
+.terminal-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding: 10px 20px;
+
+    background: #17121f;
+    border-top: 1px solid #392c47;
+
+    color: #a99bb8;
+    font-family: monospace;
+    font-size: 10px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .terminal-workspace {
+        display: block;
+        overflow-y: auto;
+    }
+
+    .terminal-sidebar {
+        max-height: 250px;
+        border-right: none;
+        border-bottom: 1px solid #392c47;
+    }
+
+    .terminal-principal {
+        overflow: visible;
+        padding: 10px;
+    }
+
+    .terminal-cabecera {
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+
+    .terminal-cabecera h2 {
+        font-size: 20px;
+    }
+
+    .terminal-editor-contenedor {
+        height: 200px;
+    }
+
+    .terminal-footer {
+        flex-wrap: wrap;
+    }
+}
+
+/* ==========================================
+   VALIDACION EDUCATIVA
+   ========================================== */
+
+.terminal-boton.validar {
+    background: #22c55e;
+    color: #052e16;
+    border-color: #22c55e;
+}
+
+.terminal-boton.validar:hover {
+    background: #4ade80;
+    border-color: #86efac;
+}
+
+.terminal-validacion-resumen {
+    padding: 18px;
+    margin-bottom: 15px;
+
+    background: #241a32;
+
+    border: 1px solid #63447c;
+    border-radius: 8px;
+
+    color: #d8b4fe;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.terminal-validacion-item {
+    padding: 12px;
+    margin-bottom: 8px;
+
+    border: 1px solid;
+    border-radius: 7px;
+
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.terminal-validacion-item strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.terminal-validacion-item p {
+    margin: 0;
+}
+
+.terminal-validacion-item.correcta {
+    background: #123025;
+    border-color: #166534;
+    color: #86efac;
+}
+
+.terminal-validacion-item.incorrecta {
+    background: #351923;
+    border-color: #9f1239;
+    color: #fda4af;
+}
+
+.terminal-resultados > .terminal-boton.validar {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+}

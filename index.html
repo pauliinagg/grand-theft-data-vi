@@ -1,0 +1,957 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grand Theft Data VI | SQL Edition</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/phone.css">
+    <link rel="stylesheet" href="css/sqlpedia.css">
+    <link rel="stylesheet" href="css/terminal.css">
+    <link rel="stylesheet" href="css/missions.css">
+    <link rel="stylesheet" href="css/dante.css">
+    <link rel="stylesheet" href="css/victoria.css">
+    <link rel="stylesheet" href="css/economy.css">
+    <link rel="stylesheet" href="css/achievements.css">
+    <link rel="stylesheet" href="css/integration.css">
+    <script src="lib/sql-wasm.js" defer></script>
+    <script src="js/progress.js" defer></script>
+    <script src="js/database.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/phone.js" defer></script>
+    <script src="js/sqlpedia.js" defer></script>
+    <script src="js/terminal.js" defer></script>
+    <script src="js/validators.js" defer></script>
+    <script src="js/missions.js" defer></script>
+    <script src="js/games/lucia.js" defer></script>
+    <script src="js/games/dante.js" defer></script>
+    <script defer src="js/games/victoria.js"></script>
+    <script defer src="js/economy.js"></script>
+    <script defer src="js/achievements.js"></script>
+    <script defer src="js/integration.js"></script>
+</head>
+
+<body>
+
+    <!-- PANTALLA DE INICIO -->
+    <main id="pantalla-inicio" class="pantalla-inicio">
+
+        <div class="overlay"></div>
+
+        <div class="etiqueta-educativa">
+            PROYECTO EDUCATIVO · 1º DAM
+        </div>
+
+        <div class="menu-inicio">
+
+            <p class="subtitulo">
+                BIENVENIDO A VICE CITY
+            </p>
+
+            <button id="btn-nueva-partida" class="boton principal">
+                NUEVA PARTIDA
+            </button>
+
+            <button id="btn-continuar" class="boton secundario" disabled>
+                CONTINUAR PARTIDA
+            </button>
+
+            <button id="btn-instrucciones" class="boton secundario">
+                CÓMO JUGAR
+            </button>
+
+            <button id="btn-creditos" class="boton secundario">
+                CRÉDITOS
+            </button>
+
+        </div>
+
+        <footer class="footer-inicio">
+            <span>PROGRAMACIÓN Y BASES DE DATOS</span>
+            <span>VERSIÓN 0.1</span>
+        </footer>
+
+    </main>
+
+<!-- HUD DEL JUGADOR -->
+
+<header id="hud" class="hud" hidden>
+
+    <div class="hud-identidad">
+
+        <span class="hud-logo">
+            GTD <strong>VI</strong>
+        </span>
+
+        <div>
+            <span id="hud-nivel">
+                NIVEL 1
+            </span>
+
+            <span id="hud-rango">
+                Recién llegado
+            </span>
+        </div>
+
+    </div>
+
+    <div class="hud-estadisticas">
+
+        <div class="hud-dinero">
+            <small>SALDO</small>
+            <strong id="hud-dinero">$500</strong>
+        </div>
+
+        <div class="hud-experiencia">
+
+            <small id="hud-xp">0 / 300 XP</small>
+
+            <div class="barra-xp">
+                <div id="barra-xp-relleno"></div>
+            </div>
+
+        </div>
+
+        <button id="btn-menu" class="boton-hud">
+            MENÚ
+        </button>
+            <button id="btn-telefono"
+            class="boton-hud"
+            aria-label="Abrir teléfono móvil">
+          📱 TELÉFONO
+        </button>
+
+    </div>
+
+</header>
+
+   
+<!-- PANTALLA DE INTRODUCCIÓN -->
+
+<section id="pantalla-intro"
+         class="escenario escenario-aeropuerto"
+         hidden>
+
+    <div class="ubicacion">
+        VICE CITY INTERNATIONAL AIRPORT
+    </div>
+
+    <div class="dialogo">
+
+        <span class="etiqueta">
+            CAPÍTULO 01 · UN NUEVO COMIENZO
+        </span>
+
+        <h1>Bienvenido a Vice City</h1>
+
+        <p>
+            Una nueva ciudad. Una nueva vida.
+            Miles de oportunidades.
+        </p>
+
+        <p>
+            Acabas de llegar a Vice City con
+            500 dólares en el bolsillo, un pequeño
+            apartamento y tus conocimientos de informática.
+        </p>
+
+        <p>
+            Los negocios de esta ciudad necesitan
+            personas capaces de organizar, consultar
+            y gestionar sus datos.
+        </p>
+
+        <p>
+            Tu objetivo es convertirte en el mayor
+            especialista en bases de datos de Vice City.
+        </p>
+
+        <button id="btn-apartamento"
+                class="boton principal">
+            COMENZAR AVENTURA →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- APARTAMENTO INICIAL -->
+
+<section id="pantalla-apartamento"
+         class="escenario escenario-apartamento"
+         hidden>
+
+    <div class="ubicacion">
+        OCEAN VIEW · APARTAMENTO INICIAL
+    </div>
+
+    <div class="dialogo">
+
+        <span class="etiqueta">
+            TU NUEVO HOGAR
+        </span>
+
+        <h1>Todo empieza aquí</h1>
+
+        <p>
+            Este pequeño apartamento será tu base
+            de operaciones mientras construyes
+            tu imperio en Vice City.
+        </p>
+
+        <div class="inventario-inicial">
+
+            <div>
+                <span>💵</span>
+                <strong>$500</strong>
+                <small>Capital inicial</small>
+            </div>
+
+            <div>
+                <span>🏠</span>
+                <strong>1</strong>
+                <small>Apartamento</small>
+            </div>
+
+            <div>
+                <span>📱</span>
+                <strong>1</strong>
+                <small>Teléfono</small>
+            </div>
+
+            <div>
+                <span>🚗</span>
+                <strong>0</strong>
+                <small>Vehículos</small>
+            </div>
+
+        </div>
+
+        <button id="btn-mensaje"
+                class="boton principal">
+            📱 LEER MENSAJE DE LUCÍA
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- PRIMER MENSAJE DE LUCÍA -->
+
+<dialog id="mensaje-lucia"
+        class="mensaje-telefono">
+
+    <div class="telefono-cabecera">
+        <span>MENSAJES</span>
+        <span>● 5G</span>
+    </div>
+
+    <div class="contacto">
+
+        <img src="assets/avatares/FOTO_PERFIL_LUCIA.webp"
+             alt="Lucía">
+
+        <div>
+            <strong>Lucía</strong>
+            <small>Lucia's Customs</small>
+        </div>
+
+    </div>
+
+    <div class="burbuja-mensaje">
+        ¡Ey! Me han dicho que sabes de informática.
+        Tengo un taller en Vice City y necesito
+        que alguien ponga orden en mis datos.
+    </div>
+
+    <div class="burbuja-mensaje">
+        Tengo clientes, vehículos y reparaciones
+        apuntados por todas partes. Necesito una
+        base de datos que funcione de verdad.
+    </div>
+
+    <div class="burbuja-mensaje">
+        Si me ayudas, te pagaré $1.000.
+        ¿Te interesa?
+    </div>
+
+    <div class="recompensa-mensaje">
+        <span>MISIÓN 01</span>
+        <h3>Los cimientos del imperio</h3>
+        <p>Recompensa: $1.000 · 300 XP</p>
+    </div>
+
+    <button id="btn-aceptar-mision"
+            class="boton principal">
+        ACEPTAR MISIÓN
+    </button>
+
+</dialog>
+
+
+<!-- MAPA DE VICE CITY -->
+
+
+<!-- MAPA INTERACTIVO DE VICE CITY -->
+
+<section id="pantalla-mapa"
+         class="pantalla-mapa"
+         hidden>
+
+    <div class="mapa-cabecera">
+
+        <span class="etiqueta">
+            EXPLORACIÓN LIBRE
+        </span>
+
+        <h1>VICE CITY</h1>
+
+        <p>Selecciona una localización para desplazarte.</p>
+
+    </div>
+
+    <div class="mapa-contenedor">
+
+        <img class="mapa-ciudad"
+             src="assets/mapa/01_mapa_vice_city.png"
+             alt="Mapa interactivo de Vice City">
+
+        <!-- AEROPUERTO -->
+
+        <button class="punto-mapa"
+                data-destino="aeropuerto"
+                style="--x:10.3%; --y:61.3%;"
+                aria-label="Aeropuerto">
+
+            <span class="nombre-punto">Aeropuerto</span>
+
+        </button>
+
+        <!-- TALLER DE LUCÍA -->
+
+        <button class="punto-mapa"
+                data-destino="lucia"
+                style="--x:25.6%; --y:23.1%;"
+                aria-label="Lucia's Customs">
+
+            <span class="nombre-punto">Lucia's Customs</span>
+
+        </button>
+
+        <!-- CONCESIONARIO DE DANTE -->
+
+        <button class="punto-mapa"
+                data-destino="dante"
+                style="--x:35.9%; --y:33.7%;"
+                aria-label="Dante Motors">
+
+            <span class="nombre-punto">Dante Motors</span>
+
+        </button>
+
+        <!-- APARTAMENTO -->
+
+        <button class="punto-mapa"
+                data-destino="apartamento"
+                style="--x:50.5%; --y:39.1%;"
+                aria-label="Apartamento">
+
+            <span class="nombre-punto">Tu apartamento</span>
+
+        </button>
+
+        <!-- OFICINA DE VICTORIA -->
+
+        <button class="punto-mapa"
+                data-destino="victoria"
+                style="--x:64.2%; --y:22.7%;"
+                aria-label="Victoria Enterprises">
+
+            <span class="nombre-punto">Victoria Enterprises</span>
+
+        </button>
+
+        <!-- GARAJE -->
+
+        <button class="punto-mapa"
+                data-destino="garaje"
+                style="--x:58.4%; --y:51.9%;"
+                aria-label="Garaje">
+
+            <span class="nombre-punto">Tu garaje</span>
+
+        </button>
+
+        <!-- MANSIÓN -->
+
+        <button class="punto-mapa"
+                data-destino="mansion"
+                style="--x:74%; --y:69.8%;"
+                aria-label="Mansión">
+
+            <span class="nombre-punto">Tu mansión</span>
+
+        </button>
+
+    </div>
+
+    <div class="leyenda-estados">
+
+        <span class="estado-disponible">
+            ● Disponible
+        </span>
+
+        <span class="estado-activo">
+            ● Misión activa
+        </span>
+
+        <span class="estado-bloqueado">
+            ● Bloqueado
+        </span>
+
+    </div>
+
+    <div id="mapa-mision-activa"
+         class="mapa-mision-activa">
+
+        <span class="etiqueta">MISIÓN ACTUAL</span>
+
+        <h2 id="mapa-mision-titulo">
+            Los cimientos del imperio
+        </h2>
+
+        <p id="mapa-mision-descripcion">
+            Dirígete al taller de Lucía.
+        </p>
+
+    </div>
+
+    <button id="btn-regresar-apartamento"
+            class="boton secundario">
+
+        VOLVER AL APARTAMENTO
+
+    </button>
+
+</section>
+
+
+<!-- ESCENARIO DINÁMICO DE LOCALIZACIONES -->
+
+<section id="pantalla-localizacion"
+         class="escenario escenario-localizacion"
+         hidden>
+
+    <div id="localizacion-nombre"
+         class="ubicacion">
+    </div>
+
+    <div class="dialogo">
+
+        <div class="contacto-localizacion">
+
+            <img id="localizacion-avatar"
+                 alt=""
+                 hidden>
+
+            <div>
+
+                <span id="localizacion-etiqueta"
+                      class="etiqueta">
+                </span>
+
+                <h1 id="localizacion-titulo"></h1>
+
+            </div>
+
+        </div>
+
+        <p id="localizacion-descripcion"></p>
+
+        <div id="localizacion-recompensa"
+             class="recompensa-mensaje"
+             hidden>
+        </div>
+
+        <div class="acciones-localizacion">
+
+            <button id="btn-iniciar-mision"
+                    class="boton principal"
+                    hidden>
+
+                INICIAR MISIÓN
+
+            </button>
+
+            <button id="btn-volver-mapa"
+                    class="boton secundario">
+
+                VOLVER AL MAPA
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- VENTANA INFORMATIVA -->
+    <dialog id="modal">
+
+        <h2 id="modal-titulo"></h2>
+
+        <p id="modal-contenido"></p>
+
+        <button id="btn-cerrar" class="boton principal">
+            CERRAR
+        </button>
+
+    </dialog>
+
+<!-- TELÉFONO MÓVIL -->
+
+<dialog id="telefono" class="telefono">
+
+    <div class="telefono-status">
+
+        <span id="telefono-hora">12:30</span>
+
+        <div class="telefono-camara"></div>
+
+        <span>▰ 5G 🔋</span>
+
+    </div>
+
+    <button id="telefono-cerrar"
+            class="telefono-cerrar"
+            aria-label="Cerrar teléfono">
+        ×
+    </button>
+
+    <!-- ESCRITORIO -->
+
+    <div id="telefono-home"
+         class="telefono-home">
+
+        <div class="telefono-marca">
+
+            <span>GRAND THEFT DATA VI</span>
+
+            <h2>VICE CITY</h2>
+
+            <small>Controla los datos.</small>
+
+        </div>
+
+        <div class="telefono-apps">
+
+            <button data-app="mensajes">
+                <span class="app-icono app-mensajes">
+                    💬
+                </span>
+                <small>Mensajes</small>
+            </button>
+
+            <button data-app="banco">
+                <span class="app-icono app-banco">
+                    🏦
+                </span>
+                <small>Banco</small>
+            </button>
+
+            <button data-app="gps">
+                <span class="app-icono app-gps">
+                    📍
+                </span>
+                <small>GPS</small>
+            </button>
+
+            <button data-app="sqlpedia">
+                <span class="app-icono app-sqlpedia">
+                    📚
+                </span>
+                <small>SQLpedia</small>
+            </button>
+
+            <button data-app="garaje">
+                <span class="app-icono app-garaje">
+                    🚘
+                </span>
+                <small>Garaje</small>
+            </button>
+
+            <button data-app="perfil">
+                <span class="app-icono app-perfil">
+                    👤
+                </span>
+                <small>Perfil</small>
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- CONTENIDO DE LAS APLICACIONES -->
+
+    <div id="telefono-app" hidden>
+
+        <div class="telefono-app-cabecera">
+
+            <button id="telefono-atras"
+                    aria-label="Volver al escritorio">
+                ‹
+            </button>
+
+            <h2 id="telefono-app-titulo"></h2>
+
+        </div>
+
+        <div id="telefono-app-contenido"></div>
+
+    </div>
+
+    <!-- BOTÓN INICIO -->
+
+    <button id="telefono-inicio"
+            class="telefono-inicio"
+            aria-label="Inicio del teléfono">
+
+        <span></span>
+
+    </button>
+
+</dialog>
+
+<!-- =====================================
+     TERMINAL SQL
+     ===================================== -->
+
+<dialog id="terminal-sql"
+        class="terminal-sql"
+        aria-labelledby="terminal-titulo">
+
+    <!-- CABECERA -->
+
+    <header class="terminal-cabecera">
+
+        <div>
+
+            <span class="terminal-marca">
+                GRAND THEFT DATA VI
+            </span>
+
+            <h2 id="terminal-titulo">
+                SQL TERMINAL
+            </h2>
+
+            <p id="terminal-empresa"></p>
+
+        </div>
+
+        <div class="terminal-cabecera-acciones">
+
+            <button id="terminal-ayuda"
+                    class="terminal-boton">
+
+                📚 SQLPEDIA
+
+            </button>
+
+            <button id="terminal-cerrar"
+                    class="terminal-boton">
+
+                ✕ SALIR
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ESPACIO DE TRABAJO -->
+
+    <div class="terminal-workspace">
+
+        <!-- EXPLORADOR DE BASE DE DATOS -->
+
+        <aside class="terminal-sidebar">
+
+            <h3>🗄️ EXPLORADOR</h3>
+
+            <div class="terminal-conexion">
+
+                <span class="terminal-led"></span>
+
+                SQLite conectado
+
+            </div>
+
+            <p id="terminal-base-nombre"></p>
+
+            <h4>TABLAS</h4>
+
+            <div id="terminal-tablas"></div>
+
+            <div id="terminal-detalle-tabla"></div>
+
+            <button id="terminal-actualizar"
+                    class="terminal-boton">
+
+                ↻ ACTUALIZAR
+
+            </button>
+
+        </aside>
+
+
+        <!-- EDITOR Y RESULTADOS -->
+
+        <main class="terminal-principal">
+
+            <!-- EDITOR SQL -->
+
+            <section class="terminal-editor-panel">
+
+                <div class="terminal-panel-cabecera">
+
+                    <h3>EDITOR SQL</h3>
+
+                    <span>consulta.sql</span>
+
+                </div>
+
+                <div class="terminal-editor-contenedor">
+
+                    <div id="terminal-lineas"
+                         class="terminal-lineas"
+                         aria-hidden="true">
+
+                        1
+
+                    </div>
+
+                    <textarea
+                        id="terminal-editor"
+                        aria-label="Editor de instrucciones SQL"
+                        spellcheck="false"
+                        autocorrect="off"
+                        autocapitalize="off"
+                        autocomplete="off"
+                        placeholder="-- Escribe aquí tu código SQL..."
+                    ></textarea>
+
+                </div>
+
+                <div class="terminal-toolbar">
+
+                    <button id="terminal-ejecutar"
+                            class="terminal-boton ejecutar">
+
+                        ▶ EJECUTAR
+
+                    </button>
+                    <button id="terminal-validar"
+                            class="terminal-boton validar"
+                            hidden>
+
+                        ✓ VALIDAR RETO
+
+                    </button>
+
+                    <button id="terminal-limpiar"
+                            class="terminal-boton">
+
+                        LIMPIAR
+
+                    </button>
+
+                    <button id="terminal-reiniciar"
+                            class="terminal-boton peligro">
+
+                        REINICIAR BD
+
+                    </button>
+
+                    <small>⌘ / Ctrl + Enter</small>
+
+                </div>
+
+            </section>
+
+
+            <!-- RESULTADOS -->
+
+            <section class="terminal-resultados-panel">
+
+                <div class="terminal-panel-cabecera">
+
+                    <h3>RESULTADOS</h3>
+
+                    <span id="terminal-tiempo"></span>
+
+                </div>
+
+                <div id="terminal-estado"
+                     class="terminal-estado"
+                     role="status"
+                     aria-live="polite">
+
+                    Terminal preparada.
+
+                </div>
+
+                <div id="terminal-resultados"
+                     class="terminal-resultados">
+
+                    Ejecuta una instrucción SQL
+                    para visualizar los resultados.
+
+                </div>
+
+            </section>
+
+
+            <!-- HISTORIAL -->
+
+            <details class="terminal-historial">
+
+                <summary>HISTORIAL DE CONSULTAS</summary>
+
+                <div id="terminal-historial-lista"></div>
+
+            </details>
+
+        </main>
+
+    </div>
+
+
+    <!-- PIE DE TERMINAL -->
+
+    <footer class="terminal-footer">
+
+        <span>GTD VI · SQL ENGINE</span>
+
+        <span id="terminal-modo">
+            MODO PRÁCTICA
+        </span>
+
+        <span>SQLite / SQL.js</span>
+
+    </footer>
+
+</dialog>
+
+<!-- =====================================
+     MOTOR DE MISIONES
+     ===================================== -->
+
+<dialog id="pantalla-mision"
+        class="pantalla-mision"
+        aria-labelledby="mision-titulo">
+
+    <header class="mision-cabecera">
+
+        <div class="mision-identidad">
+
+            <img id="mision-avatar" alt="">
+
+            <div>
+
+                <span id="mision-empresa"></span>
+
+                <h2 id="mision-titulo"></h2>
+
+                <p id="mision-subtitulo"></p>
+
+            </div>
+
+        </div>
+
+        <div class="mision-acciones">
+
+            <button id="mision-ayuda"
+                    class="mision-boton">
+
+                📚 SQLPEDIA
+
+            </button>
+
+            <button id="mision-salir"
+                    class="mision-boton">
+
+                ✕ SALIR
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- PROGRESO DE LA MISION -->
+
+    <div class="mision-progreso">
+
+        <div class="mision-progreso-info">
+
+            <span id="mision-progreso-texto"></span>
+
+            <span id="mision-xp"></span>
+
+        </div>
+
+        <div class="mision-barra">
+
+            <div id="mision-barra-relleno"></div>
+
+        </div>
+
+        <nav id="mision-retos-nav"
+             aria-label="Retos de la misión">
+        </nav>
+
+    </div>
+
+
+    <!-- CONTENIDO DINAMICO -->
+
+    <main id="mision-contenido"
+          class="mision-contenido">
+    </main>
+
+
+    <!-- MENSAJES Y FEEDBACK -->
+
+    <div id="mision-feedback"
+         class="mision-feedback"
+         role="status"
+         aria-live="polite"
+         hidden>
+    </div>
+
+
+    <!-- PIE DE MISION -->
+
+    <footer class="mision-footer">
+
+        <span>GTD VI · MISSION SYSTEM</span>
+
+        <span>VICE CITY</span>
+
+    </footer>
+
+</dialog>
+
+</body>
+
+</html>

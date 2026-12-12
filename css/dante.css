@@ -1,0 +1,3103 @@
+
+/* ==========================================
+   GRAND THEFT DATA VI
+   DANTE MOTORS
+   ========================================== */
+
+.dante-cliente-vip {
+    padding: 25px;
+    margin: 20px 0;
+
+    background: linear-gradient(
+        125deg,
+        #102d39,
+        #151221 70%
+    );
+
+    border: 1px solid #00e5ff;
+    border-radius: 12px;
+
+    box-shadow: 0 0 25px #00e5ff12;
+}
+
+.dante-etiqueta {
+    color: #00e5ff;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.dante-cliente-vip h3 {
+    color: #ffffff;
+    margin: 12px 0;
+}
+
+.dante-cliente-vip p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.dante-criterios {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.dante-criterio {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+
+    padding: 20px;
+
+    background: #0c1522;
+
+    border: 1px solid #235364;
+    border-radius: 10px;
+}
+
+.dante-criterio > span {
+    font-size: 28px;
+}
+
+.dante-criterio small {
+    color: #94a3b8;
+
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.dante-criterio strong {
+    color: #67e8f9;
+
+    font-size: clamp(20px, 3vw, 32px);
+}
+
+
+/* PANELES DE INFORMACION */
+
+.dante-panel {
+    padding: 20px;
+    margin: 20px 0;
+
+    background: #111827;
+
+    border: 1px solid #334155;
+    border-radius: 10px;
+}
+
+.dante-panel h4 {
+    margin: 0 0 15px;
+
+    color: #67e8f9;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.dante-panel p {
+    color: #cbd5e1;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.dante-panel code {
+    color: #67e8f9;
+}
+
+.dante-columnas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin: 15px 0;
+}
+
+.dante-columnas code {
+    padding: 9px 12px;
+
+    background: #164e63;
+
+    border: 1px solid #0e7490;
+    border-radius: 6px;
+
+    color: #cffafe;
+    font-size: 12px;
+}
+
+
+/* ACCESO A LA TERMINAL */
+
+.dante-terminal-acceso {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 22px;
+    margin: 20px 0;
+
+    background: linear-gradient(
+        120deg,
+        #12313b,
+        #111827
+    );
+
+    border: 1px solid #0891b2;
+    border-radius: 10px;
+}
+
+.dante-terminal-acceso > span {
+    font-size: 45px;
+}
+
+.dante-terminal-acceso h3 {
+    color: #67e8f9;
+    font-size: 18px;
+}
+
+.dante-terminal-acceso p {
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.dante-terminal-acceso button {
+    margin-top: 10px;
+}
+
+
+/* ESCAPARATE DE VEHICULOS */
+
+.dante-escaparate {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.dante-coche {
+    background: #0b1220;
+
+    border: 1px solid #334155;
+    border-top: 3px solid var(--coche-color);
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.2s,
+        border-color 0.2s;
+}
+
+.dante-coche:hover {
+    transform: translateY(-4px);
+    border-color: var(--coche-color);
+}
+
+.dante-coche-imagen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 150px;
+    padding: 10px;
+
+    background: radial-gradient(
+        ellipse at center,
+        #334155,
+        #0b1220 75%
+    );
+}
+
+.dante-coche-imagen svg {
+    display: block;
+
+    width: 100%;
+    max-width: 300px;
+
+    filter: drop-shadow(
+        0 0 10px var(--coche-color)
+    );
+}
+
+.dante-coche-info {
+    padding: 18px;
+}
+
+.dante-coche-info > small {
+    color: #94a3b8;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.dante-coche-info h3 {
+    margin: 8px 0;
+
+    color: #ffffff;
+    font-size: 23px;
+}
+
+.dante-coche-info > strong {
+    color: #facc15;
+
+    font-size: 21px;
+}
+
+.dante-coche-datos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-top: 15px;
+    padding-top: 12px;
+
+    border-top: 1px solid #334155;
+}
+
+.dante-coche-datos span {
+    padding: 6px 8px;
+
+    background: #1e293b;
+
+    border-radius: 5px;
+
+    color: #cbd5e1;
+    font-size: 11px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .dante-escaparate {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+
+    .dante-criterios,
+    .dante-escaparate {
+        grid-template-columns: 1fr;
+    }
+
+    .dante-cliente-vip,
+    .dante-panel {
+        padding: 15px;
+    }
+
+    .dante-terminal-acceso {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ==========================================
+   IMAGENES REALES DEL CATALOGO
+   ========================================== */
+
+.dante-coche-imagen {
+
+    position: relative;
+
+    aspect-ratio: 16 / 9;
+
+    min-height: 0;
+
+    padding: 0;
+
+    overflow: hidden;
+
+    background: #10091b;
+}
+
+.dante-coche-imagen img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.4s ease;
+}
+
+.dante-coche:hover .dante-coche-imagen img {
+
+    transform: scale(1.05);
+}
+
+.dante-coche-imagen::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        transparent 70%,
+        #0b1220
+    );
+
+    pointer-events: none;
+}
+
+.dante-coche {
+
+    box-shadow: 0 8px 25px #00000040;
+}
+
+
+/* ==========================================
+   DANTE MOTORS - CATALOGO VIP
+   ========================================== */
+
+.dante-vip-portada {
+
+    position: relative;
+
+    padding: 45px 20px;
+    margin: 25px 0;
+
+    text-align: center;
+
+    background: radial-gradient(
+        ellipse at top,
+        #40321b,
+        #111111 65%
+    );
+
+    border: 1px solid #c9a45c;
+    border-radius: 12px;
+
+    box-shadow: 0 0 30px #c9a45c15;
+}
+
+.dante-vip-corona {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #e7c77d;
+
+    font-size: 58px;
+}
+
+.dante-vip-exclusivo {
+
+    color: #d4af70;
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.dante-vip-portada h2 {
+
+    margin: 15px 0;
+
+    color: #f5e6c8;
+
+    font-family: Georgia, serif;
+    font-size: clamp(26px, 5vw, 48px);
+
+    letter-spacing: 5px;
+}
+
+.dante-vip-portada p {
+
+    color: #c9b99b;
+
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.dante-vip-separador {
+
+    width: 100px;
+    height: 1px;
+
+    margin: 25px auto;
+
+    background: #c9a45c;
+}
+
+.dante-vip-portada > span:last-child {
+
+    color: #a89b84;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* INFORMACION DE ORDENACION */
+
+.dante-orden-info {
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 20px;
+    margin-top: 20px;
+
+    background: #211c15;
+
+    border: 1px solid #66522f;
+    border-radius: 8px;
+}
+
+.dante-orden-info > span {
+
+    font-size: 32px;
+}
+
+.dante-orden-info strong {
+
+    color: #e7c77d;
+}
+
+.dante-orden-info p {
+
+    margin: 8px 0 0;
+}
+
+
+/* CATALOGO GENERADO */
+
+.dante-catalogo-panel {
+
+    background: #101010;
+
+    border-color: #8d7446;
+}
+
+.dante-catalogo-cabecera {
+
+    padding: 30px 10px;
+
+    text-align: center;
+}
+
+.dante-catalogo-cabecera h2 {
+
+    margin: 18px 0;
+
+    color: #f5e6c8;
+
+    font-family: Georgia, serif;
+    font-size: clamp(20px, 3vw, 32px);
+    letter-spacing: 3px;
+}
+
+.dante-catalogo-cabecera p {
+
+    color: #a89b84;
+}
+
+.dante-catalogo-resumen {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.dante-catalogo-resumen > div {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    padding: 20px;
+
+    background: #1d1912;
+
+    border: 1px solid #66522f;
+    border-radius: 8px;
+}
+
+.dante-catalogo-resumen small {
+
+    color: #b6a78b;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.dante-catalogo-resumen strong {
+
+    color: #e7c77d;
+
+    font-size: clamp(20px, 3vw, 30px);
+}
+
+
+/* TARJETAS DE VEHICULOS */
+
+.dante-catalogo-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.dante-vip-coche {
+
+    overflow: hidden;
+
+    background: #171717;
+
+    border: 1px solid #403a30;
+    border-radius: 9px;
+
+    transition:
+        transform .25s ease,
+        border-color .25s ease;
+}
+
+.dante-vip-coche:hover {
+
+    transform: translateY(-4px);
+
+    border-color: #c9a45c;
+}
+
+.dante-vip-coche.destacado {
+
+    border-color: #e7c77d;
+
+    box-shadow: 0 0 20px #c9a45c30;
+}
+
+.dante-vip-imagen {
+
+    position: relative;
+
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+}
+
+.dante-vip-imagen img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .4s ease;
+}
+
+.dante-vip-coche:hover img {
+
+    transform: scale(1.05);
+}
+
+.dante-vip-posicion {
+
+    position: absolute;
+
+    top: 10px;
+    left: 10px;
+
+    padding: 8px 12px;
+
+    background: #0a0a0ae8;
+
+    border: 1px solid #c9a45c;
+    border-radius: 5px;
+
+    color: #e7c77d;
+
+    font-family: monospace;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.dante-vip-premium {
+
+    position: absolute;
+
+    bottom: 10px;
+    right: 10px;
+
+    padding: 7px 10px;
+
+    background: #e7c77d;
+
+    border-radius: 4px;
+
+    color: #241a0b;
+
+    font-size: 9px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.dante-vip-info {
+
+    padding: 20px;
+}
+
+.dante-vip-info small {
+
+    color: #a89b84;
+
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.dante-vip-info h3 {
+
+    margin: 10px 0;
+
+    color: #f5e6c8;
+
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+.dante-vip-info strong {
+
+    color: #e7c77d;
+
+    font-size: 23px;
+}
+
+
+/* PIE DEL CATALOGO */
+
+.dante-catalogo-pie {
+
+    padding: 35px 10px;
+    margin: 25px 0;
+
+    text-align: center;
+
+    border-top: 1px solid #66522f;
+    border-bottom: 1px solid #66522f;
+}
+
+.dante-catalogo-pie > span {
+
+    color: #e7c77d;
+
+    font-size: 36px;
+}
+
+.dante-catalogo-pie p {
+
+    color: #e7c77d;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.dante-catalogo-pie small {
+
+    color: #a89b84;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .dante-catalogo-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+
+    .dante-catalogo-grid,
+    .dante-catalogo-resumen {
+
+        grid-template-columns: 1fr;
+    }
+
+    .dante-vip-portada {
+
+        padding: 30px 12px;
+    }
+
+    .dante-vip-exclusivo {
+
+        letter-spacing: 2px;
+    }
+}
+
+/* ==========================================
+   DANTE - RETO 3
+   VICE CITY TRACKING SYSTEM
+   ========================================== */
+
+.dante-operaciones {
+
+    padding: 20px;
+    margin: 25px 0;
+
+    background: #080f19;
+
+    border: 1px solid #0e7490;
+    border-radius: 12px;
+
+    box-shadow: 0 0 25px #00e5ff12;
+}
+
+.dante-operaciones-cabecera {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+.dante-operaciones-cabecera h3 {
+
+    margin: 8px 0 0;
+
+    color: #67e8f9;
+
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.dante-sistema-activo {
+
+    padding: 7px 12px;
+
+    background: #052e16;
+
+    border: 1px solid #166534;
+    border-radius: 5px;
+
+    color: #4ade80;
+
+    font-family: monospace;
+    font-size: 11px;
+}
+
+
+/* MAPA DE OPERACIONES */
+
+.dante-mapa-tracking {
+
+    position: relative;
+
+    overflow: hidden;
+
+    border: 1px solid #164e63;
+    border-radius: 9px;
+}
+
+.dante-mapa-tracking > img {
+
+    display: block;
+
+    width: 100%;
+    max-height: 360px;
+
+    object-fit: contain;
+
+    background: #080f19;
+
+    filter: brightness(.7) saturate(.8);
+}
+
+.dante-mapa-overlay {
+
+    position: absolute;
+
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    padding: 15px;
+
+    background: #07121aeb;
+
+    border-left: 3px solid #00e5ff;
+    border-radius: 6px;
+}
+
+.dante-mapa-overlay span {
+
+    color: #67e8f9;
+
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.dante-mapa-overlay strong {
+
+    color: #e2e8f0;
+
+    font-family: monospace;
+    font-size: 14px;
+}
+
+.dante-mapa-overlay small {
+
+    color: #94a3b8;
+
+    font-size: 10px;
+}
+
+.dante-mapa-overlay.localizado {
+
+    border-left-color: #22c55e;
+}
+
+.dante-mapa-overlay.localizado strong {
+
+    color: #4ade80;
+}
+
+
+/* DISTRITOS */
+
+.dante-distritos {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.dante-distritos > div {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px;
+
+    background: #111827;
+
+    border: 1px solid #334155;
+    border-radius: 7px;
+}
+
+.dante-distritos span {
+
+    font-size: 24px;
+}
+
+.dante-distritos strong {
+
+    color: #cbd5e1;
+
+    font-size: 12px;
+}
+
+
+/* MODELO RELACIONAL */
+
+.dante-join-esquema {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        90px
+        minmax(0, 1fr);
+
+    align-items: start;
+    gap: 15px;
+
+    margin-top: 20px;
+}
+
+.dante-join-tabla {
+
+    overflow: hidden;
+
+    background: #080f19;
+
+    border: 1px solid #155e75;
+    border-radius: 8px;
+}
+
+.dante-join-tabla header {
+
+    padding: 15px;
+
+    background: #164e63;
+
+    color: #cffafe;
+
+    font-family: monospace;
+    font-size: 14px;
+    font-weight: bold;
+
+    overflow-wrap: anywhere;
+}
+
+.dante-join-tabla > div {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+
+    padding: 11px;
+
+    border-bottom: 1px solid #1e293b;
+
+    color: #cbd5e1;
+
+    font-family: monospace;
+    font-size: 12px;
+
+    overflow-wrap: anywhere;
+}
+
+.dante-join-tabla b {
+
+    color: #facc15;
+}
+
+.dante-join-tabla .campo-relacion {
+
+    background: #123b49;
+
+    border-left: 3px solid #00e5ff;
+
+    color: #67e8f9;
+}
+
+.dante-join-conexion {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+    padding-top: 65px;
+
+    color: #67e8f9;
+}
+
+.dante-join-conexion span {
+
+    font-family: monospace;
+    font-size: 12px;
+}
+
+.dante-join-conexion strong {
+
+    font-size: 45px;
+}
+
+.dante-join-conexion small {
+
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* INFORME DE LOCALIZACION */
+
+.dante-tracking-resumen {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.dante-tracking-resumen > div {
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    padding: 18px;
+
+    background: #080f19;
+
+    border: 1px solid #155e75;
+    border-radius: 8px;
+}
+
+.dante-tracking-resumen small {
+
+    color: #94a3b8;
+
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.dante-tracking-resumen strong {
+
+    color: #67e8f9;
+
+    font-size: 28px;
+}
+
+.dante-tracking-resumen .tracking-exito {
+
+    color: #4ade80;
+
+    font-size: 18px;
+}
+
+
+/* CONCESIONARIOS */
+
+.dante-sucursales {
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.dante-sucursal {
+
+    overflow: hidden;
+
+    background: #080f19;
+
+    border: 1px solid #334155;
+    border-left: 4px solid var(--distrito-color);
+    border-radius: 10px;
+}
+
+.dante-sucursal > header {
+
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding: 20px;
+
+    background: #111827;
+
+    border-bottom: 1px solid #334155;
+}
+
+.dante-sucursal-icono {
+
+    font-size: 32px;
+}
+
+.dante-sucursal header small {
+
+    color: var(--distrito-color);
+
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.dante-sucursal header h3 {
+
+    margin: 6px 0 0;
+
+    color: #f1f5f9;
+
+    font-size: 18px;
+}
+
+.dante-sucursal-total {
+
+    margin-left: auto;
+    padding: 8px 10px;
+
+    background: #1e293b;
+
+    border-radius: 5px;
+
+    color: var(--distrito-color);
+
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.dante-sucursal-coches {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+    padding: 20px;
+}
+
+.dante-tracking-coche {
+
+    overflow: hidden;
+
+    background: #111827;
+
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.dante-tracking-imagen {
+
+    position: relative;
+
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+}
+
+.dante-tracking-imagen img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .3s ease;
+}
+
+.dante-tracking-coche:hover img {
+
+    transform: scale(1.05);
+}
+
+.dante-tracking-imagen span {
+
+    position: absolute;
+
+    bottom: 8px;
+    left: 8px;
+
+    padding: 6px 9px;
+
+    background: #052e16e8;
+
+    border: 1px solid #166534;
+    border-radius: 4px;
+
+    color: #86efac;
+
+    font-size: 9px;
+    font-weight: bold;
+}
+
+.dante-tracking-coche > strong {
+
+    display: block;
+
+    padding: 15px;
+
+    color: #e2e8f0;
+
+    font-size: 16px;
+}
+
+
+/* CONCLUSION EDUCATIVA */
+
+.dante-tracking-conclusion {
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 20px;
+    margin: 25px 0;
+
+    background: #052e162e;
+
+    border: 1px solid #166534;
+    border-radius: 8px;
+}
+
+.dante-tracking-conclusion > span {
+
+    color: #4ade80;
+
+    font-size: 35px;
+}
+
+.dante-tracking-conclusion strong {
+
+    color: #86efac;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.dante-tracking-conclusion p {
+
+    margin-bottom: 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .dante-join-esquema {
+
+        grid-template-columns: 1fr;
+    }
+
+    .dante-join-conexion {
+
+        padding: 0;
+    }
+
+    .dante-join-conexion strong {
+
+        transform: rotate(90deg);
+    }
+
+    .dante-distritos,
+    .dante-tracking-resumen {
+
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .dante-sucursal-coches {
+
+        grid-template-columns: 1fr;
+
+        padding: 12px;
+    }
+
+    .dante-operaciones {
+
+        padding: 12px;
+    }
+
+    .dante-sucursal-total {
+
+        margin-left: 0;
+    }
+}
+
+/* ==========================================
+   DANTE CAPITAL
+   FINANCIAL INTELLIGENCE
+   ========================================== */
+
+.capital-dashboard,
+.capital-documento {
+
+    --capital-verde: #047857;
+    --capital-oscuro: #102b25;
+    --capital-texto: #172b24;
+    --capital-secundario: #64748b;
+    --capital-borde: #dce5df;
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+    color: var(--capital-texto);
+
+    background: #f4f7f5;
+
+    border: 1px solid #dce5df;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 40px #00000030;
+}
+
+.capital-dashboard {
+
+    margin: 25px 0;
+}
+
+
+/* CABECERA CORPORATIVA */
+
+.capital-header {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding: 24px;
+
+    background: #102b25;
+
+    color: #ffffff;
+}
+
+.capital-identidad {
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.capital-logo {
+
+    display: grid;
+    place-content: center;
+
+    width: 52px;
+    height: 52px;
+
+    border: 1px solid #6ee7b7;
+    border-radius: 8px;
+
+    color: #ffffff;
+
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.capital-logo span {
+
+    color: #6ee7b7;
+}
+
+.capital-identidad strong {
+
+    display: block;
+
+    font-size: 17px;
+    letter-spacing: 3px;
+}
+
+.capital-identidad small {
+
+    display: block;
+
+    margin-top: 5px;
+
+    color: #a7f3d0;
+
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.capital-privado {
+
+    padding: 8px 12px;
+
+    background: #ffffff10;
+
+    border: 1px solid #ffffff25;
+    border-radius: 5px;
+
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* CONTENIDO PRINCIPAL */
+
+.capital-contenido {
+
+    padding: 25px;
+}
+
+.capital-etiqueta {
+
+    color: #047857;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.capital-bienvenida h2 {
+
+    margin: 10px 0;
+
+    color: #102b25;
+
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 700;
+}
+
+.capital-bienvenida p {
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+.capital-periodo {
+
+    display: inline-block;
+
+    padding: 8px 12px;
+    margin-top: 10px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce5df;
+    border-radius: 5px;
+
+    color: #475569;
+
+    font-size: 11px;
+}
+
+
+/* INDICADORES FINANCIEROS */
+
+.capital-kpis {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 14px;
+
+    margin: 25px 0;
+}
+
+.capital-kpi {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+
+    min-width: 0;
+
+    padding: 20px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce5df;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px #102b2508;
+}
+
+.capital-kpi-icono {
+
+    display: grid;
+    place-items: center;
+
+    width: 38px;
+    height: 38px;
+
+    background: #dcfce7;
+
+    border-radius: 9px;
+
+    color: #047857;
+
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.capital-kpi small {
+
+    color: #64748b;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.capital-kpi strong {
+
+    color: #102b25;
+
+    font-size: clamp(19px, 3vw, 30px);
+    font-weight: 750;
+
+    font-variant-numeric: tabular-nums;
+
+    overflow-wrap: anywhere;
+}
+
+.capital-kpi-fuente {
+
+    color: #64748b;
+
+    font-size: 10px;
+}
+
+.capital-kpi.principal {
+
+    background: #047857;
+
+    border-color: #047857;
+}
+
+.capital-kpi.principal strong {
+
+    color: #ffffff;
+}
+
+.capital-kpi.principal small,
+.capital-kpi.principal .capital-kpi-fuente {
+
+    color: #d1fae5;
+}
+
+.capital-kpi.principal .capital-kpi-icono {
+
+    background: #ffffff20;
+
+    color: #ffffff;
+}
+
+
+/* ESTADO DEL SISTEMA */
+
+.capital-estado {
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 15px;
+
+    background: #fff7ed;
+
+    border: 1px solid #fed7aa;
+    border-radius: 6px;
+
+    color: #9a3412;
+
+    font-size: 12px;
+}
+
+.capital-indicador {
+
+    flex-shrink: 0;
+
+    width: 8px;
+    height: 8px;
+
+    background: #f97316;
+
+    border-radius: 50%;
+}
+
+.capital-estado.verificado {
+
+    background: #ecfdf5;
+
+    border-color: #a7f3d0;
+
+    color: #065f46;
+}
+
+.capital-estado.verificado .capital-indicador {
+
+    background: #059669;
+}
+
+.capital-informe-bloqueado {
+
+    padding: 35px 20px;
+    margin-top: 20px;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+}
+
+.capital-informe-bloqueado > span {
+
+    font-size: 32px;
+}
+
+.capital-informe-bloqueado h3 {
+
+    color: #334155;
+
+    font-size: 17px;
+}
+
+.capital-informe-bloqueado p {
+
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+.capital-footer {
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding: 16px 25px;
+
+    background: #e8efeb;
+
+    color: #64748b;
+
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* OBJETIVOS DEL RETO */
+
+.capital-objetivos {
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin: 20px 0;
+}
+
+.capital-objetivos > div {
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 18px;
+
+    background: #102b25;
+
+    border: 1px solid #23664f;
+    border-radius: 8px;
+}
+
+.capital-objetivos > div > span {
+
+    flex-shrink: 0;
+
+    color: #6ee7b7;
+
+    font-family: monospace;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.capital-objetivos strong {
+
+    color: #d1fae5;
+}
+
+.capital-objetivos p {
+
+    margin: 7px 0 0;
+
+    color: #a7c7ba;
+
+    font-size: 13px;
+}
+
+
+/* ACCESO A LA TERMINAL */
+
+.capital-terminal {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 25px;
+    margin: 25px 0;
+
+    background: linear-gradient(
+        135deg,
+        #064e3b,
+        #102b25
+    );
+
+    border: 1px solid #34d399;
+    border-radius: 10px;
+}
+
+.capital-terminal small {
+
+    color: #6ee7b7;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.capital-terminal h3 {
+
+    color: #ffffff;
+}
+
+.capital-terminal p {
+
+    color: #a7f3d0;
+
+    font-size: 13px;
+}
+
+.capital-boton {
+
+    padding: 15px 20px;
+
+    background: #6ee7b7;
+
+    border: none;
+    border-radius: 6px;
+
+    color: #064e3b;
+
+    font-weight: bold;
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        transform .2s ease;
+}
+
+.capital-boton:hover {
+
+    background: #a7f3d0;
+
+    transform: translateY(-2px);
+}
+
+.capital-boton:focus-visible {
+
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+
+/* DOCUMENTO FINANCIERO */
+
+.capital-resultado {
+
+    margin-top: 25px;
+}
+
+.capital-documento {
+
+    padding: 30px;
+
+    background: #ffffff;
+}
+
+.capital-documento-header {
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding-bottom: 22px;
+
+    border-bottom: 2px solid #047857;
+}
+
+.capital-documento-header small {
+
+    color: #047857;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.capital-documento-header h2 {
+
+    margin: 12px 0;
+
+    color: #102b25;
+
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+.capital-documento-header p {
+
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+.capital-sello {
+
+    padding: 10px 14px;
+
+    background: #ecfdf5;
+
+    border: 1px solid #059669;
+    border-radius: 4px;
+
+    color: #047857;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.capital-documento-meta {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 15px;
+
+    padding: 20px 0;
+}
+
+.capital-documento-meta > div {
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.capital-documento-meta small {
+
+    color: #64748b;
+
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.capital-documento-meta strong {
+
+    color: #334155;
+
+    font-size: 12px;
+}
+
+
+/* FACTURACION PRINCIPAL */
+
+.capital-facturacion {
+
+    padding: 30px;
+
+    background: #102b25;
+
+    border-radius: 9px;
+
+    color: #ffffff;
+}
+
+.capital-facturacion small {
+
+    display: block;
+
+    color: #a7f3d0;
+
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.capital-facturacion strong {
+
+    display: block;
+
+    margin: 15px 0;
+
+    color: #ffffff;
+
+    font-size: clamp(30px, 6vw, 52px);
+
+    font-variant-numeric: tabular-nums;
+
+    overflow-wrap: anywhere;
+}
+
+.capital-facturacion p {
+
+    color: #a7f3d0;
+
+    font-size: 12px;
+}
+
+
+/* TABLA FINANCIERA */
+
+.capital-documento-tabla {
+
+    margin: 25px 0;
+
+    overflow-x: auto;
+}
+
+.capital-documento-tabla table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    font-size: 13px;
+}
+
+.capital-documento-tabla th {
+
+    padding: 15px;
+
+    background: #e8efeb;
+
+    color: #102b25;
+
+    text-align: left;
+}
+
+.capital-documento-tabla td {
+
+    padding: 18px 15px;
+
+    border-bottom: 1px solid #dce5df;
+
+    color: #334155;
+}
+
+.capital-documento-tabla td:last-child {
+
+    color: #047857;
+
+    font-weight: bold;
+
+    font-variant-numeric: tabular-nums;
+}
+
+.capital-documento-tabla code {
+
+    padding: 5px 8px;
+
+    background: #ecfdf5;
+
+    border-radius: 4px;
+
+    color: #047857;
+}
+
+
+/* INTERPRETACION DEL INFORME */
+
+.capital-interpretacion {
+
+    margin: 25px 0;
+}
+
+.capital-interpretacion h3 {
+
+    color: #102b25;
+}
+
+.capital-interpretacion p {
+
+    color: #475569;
+
+    line-height: 1.8;
+}
+
+.capital-interpretacion strong {
+
+    color: #047857;
+}
+
+.capital-nota {
+
+    padding: 18px;
+
+    background: #f4f7f5;
+
+    border-left: 3px solid #047857;
+
+    color: #475569;
+}
+
+.capital-nota strong {
+
+    color: #047857;
+
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.capital-nota p {
+
+    margin-bottom: 0;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.capital-documento-footer {
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding-top: 20px;
+    margin-top: 30px;
+
+    border-top: 1px solid #dce5df;
+
+    color: #64748b;
+
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .capital-kpis {
+
+        grid-template-columns: 1fr;
+    }
+
+    .capital-documento-meta {
+
+        grid-template-columns: 1fr;
+    }
+
+    .capital-kpi strong {
+
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .capital-contenido,
+    .capital-documento {
+
+        padding: 16px;
+    }
+
+    .capital-header {
+
+        padding: 18px;
+    }
+
+    .capital-facturacion {
+
+        padding: 20px;
+    }
+
+    .capital-identidad strong {
+
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .capital-boton {
+
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   DANTE MOTORS - BUSINESS LEAGUE
+   FINAL CHALLENGE
+   ========================================== */
+
+.league-portada,
+.league-campeon {
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 45px 20px;
+    margin: 25px 0;
+
+    text-align: center;
+
+    background:
+        repeating-linear-gradient(
+            135deg,
+            transparent 0px,
+            transparent 35px,
+            #ffffff04 35px,
+            #ffffff04 36px
+        ),
+        radial-gradient(
+            ellipse at top,
+            #71320e,
+            #171717 65%
+        );
+
+    border: 1px solid #f97316;
+    border-radius: 12px;
+
+    box-shadow: 0 0 35px #f9731620;
+}
+
+.league-temporada {
+
+    display: inline-block;
+
+    padding: 8px 15px;
+
+    background: #f97316;
+
+    color: #171717;
+
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 3px;
+
+    transform: skew(-5deg);
+}
+
+.league-trofeo {
+
+    margin: 25px 0;
+
+    font-size: 75px;
+
+    filter: drop-shadow(0 0 20px #facc1550);
+}
+
+.league-subtitulo {
+
+    display: block;
+
+    color: #fb923c;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.league-portada h2 {
+
+    margin: 15px 0;
+
+    color: #ffffff;
+
+    font-size: clamp(36px, 8vw, 75px);
+    font-weight: 950;
+    font-style: italic;
+
+    line-height: .95;
+    letter-spacing: -2px;
+
+    text-shadow: 4px 4px 0 #9a3412;
+}
+
+.league-portada p {
+
+    margin: 25px 0;
+
+    color: #fdba74;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.league-estado {
+
+    display: inline-block;
+
+    padding: 12px 20px;
+
+    background: #171717;
+
+    border: 1px solid #a16207;
+    border-radius: 4px;
+
+    color: #facc15;
+
+    font-family: monospace;
+    font-size: 11px;
+}
+
+.league-estado.completado {
+
+    border-color: #22c55e;
+
+    color: #4ade80;
+}
+
+
+/* COMPETIDORES */
+
+.league-competidores {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.league-competidores article {
+
+    padding: 20px 12px;
+
+    text-align: center;
+
+    background: #171717;
+
+    border: 1px solid #404040;
+    border-top: 4px solid var(--equipo);
+    border-radius: 8px;
+}
+
+.league-competidores article > span {
+
+    display: block;
+
+    margin-bottom: 15px;
+
+    font-size: 40px;
+}
+
+.league-competidores small {
+
+    color: var(--equipo);
+
+    font-family: monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.league-competidores h3 {
+
+    margin: 10px 0;
+
+    color: #ffffff;
+
+    font-size: 20px;
+}
+
+.league-competidores p {
+
+    color: #a3a3a3;
+
+    font-size: 11px;
+}
+
+
+/* ESQUEMA DE TABLAS */
+
+.league-relaciones {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        30px
+        minmax(0, 1fr)
+        30px
+        minmax(0, 1fr);
+
+    align-items: center;
+    gap: 8px;
+
+    margin: 25px 0;
+}
+
+.league-tabla {
+
+    overflow: hidden;
+
+    background: #171717;
+
+    border: 1px solid #525252;
+    border-radius: 7px;
+}
+
+.league-tabla header {
+
+    padding: 13px;
+
+    background: #9a3412;
+
+    color: #ffffff;
+
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 13px;
+
+    overflow-wrap: anywhere;
+}
+
+.league-tabla > span {
+
+    display: block;
+
+    padding: 12px;
+
+    border-bottom: 1px solid #333333;
+
+    color: #d4d4d4;
+
+    font-family: monospace;
+    font-size: 11px;
+
+    overflow-wrap: anywhere;
+}
+
+.league-tabla .league-clave {
+
+    background: #431407;
+
+    border-left: 3px solid #f97316;
+
+    color: #fdba74;
+}
+
+.league-flecha {
+
+    color: #fb923c;
+
+    font-size: 30px;
+    font-weight: bold;
+
+    text-align: center;
+}
+
+
+/* INSTRUCCIONES */
+
+.league-pasos {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+
+    margin: 20px 0;
+}
+
+.league-pasos > div {
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 18px;
+
+    background: #1c1917;
+
+    border: 1px solid #57534e;
+    border-radius: 7px;
+
+    color: #e7e5e4;
+
+    font-size: 13px;
+}
+
+.league-pasos span {
+
+    color: #fb923c;
+
+    font-family: monospace;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* ACCESO AL DESAFIO */
+
+.league-acceso {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 25px;
+    margin: 25px 0;
+
+    background: linear-gradient(
+        120deg,
+        #431407,
+        #171717
+    );
+
+    border: 1px solid #f97316;
+    border-radius: 9px;
+}
+
+.league-acceso small {
+
+    color: #fb923c;
+
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.league-acceso h3 {
+
+    color: #ffffff;
+
+    font-size: 22px;
+    font-style: italic;
+}
+
+.league-acceso p {
+
+    color: #fdba74;
+
+    font-size: 13px;
+}
+
+.league-boton {
+
+    padding: 17px 24px;
+
+    background: #f97316;
+
+    border: none;
+    border-radius: 5px;
+
+    color: #171717;
+
+    font-weight: 900;
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition:
+        transform .2s ease,
+        background .2s ease;
+}
+
+.league-boton:hover {
+
+    transform: translateY(-3px);
+
+    background: #fdba74;
+}
+
+.league-boton:focus-visible {
+
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+
+
+/* PANTALLA DEL CAMPEON */
+
+.league-campeon {
+
+    background:
+        radial-gradient(
+            ellipse at top,
+            #713f12,
+            #171717 70%
+        );
+
+    border-color: #eab308;
+}
+
+.league-copa-final {
+
+    margin: 25px 0;
+
+    font-size: 100px;
+
+    filter: drop-shadow(0 0 25px #facc1560);
+
+    animation: league-entrada .7s ease-out;
+}
+
+.league-campeon > small {
+
+    color: #fde68a;
+
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.league-campeon h2 {
+
+    margin: 15px 0;
+
+    color: #facc15;
+
+    font-size: clamp(38px, 8vw, 70px);
+    font-weight: 950;
+    font-style: italic;
+
+    text-transform: uppercase;
+}
+
+.league-campeon p {
+
+    color: #d6d3d1;
+
+    font-size: 14px;
+}
+
+.league-premio {
+
+    display: block;
+
+    margin: 25px 0 15px;
+
+    color: #ffffff;
+
+    font-size: clamp(30px, 6vw, 50px);
+
+    font-variant-numeric: tabular-nums;
+}
+
+.league-cuota-ganador {
+
+    color: #fde68a;
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+@keyframes league-entrada {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(.5);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+    }
+}
+
+
+/* PANELES DE RESULTADOS */
+
+.league-podio-panel,
+.league-grafico-panel,
+.league-cuotas-panel,
+.league-aprendizaje {
+
+    padding: 25px;
+    margin: 25px 0;
+
+    background: #171717;
+
+    border: 1px solid #404040;
+    border-radius: 10px;
+}
+
+.league-podio-panel h3,
+.league-grafico-panel h3,
+.league-cuotas-panel h3,
+.league-aprendizaje h3 {
+
+    margin: 12px 0 20px;
+
+    color: #ffffff;
+
+    font-size: 24px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.league-podio-panel {
+
+    text-align: center;
+}
+
+
+/* PODIO */
+
+.league-podio {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    align-items: end;
+    gap: 12px;
+
+    margin-top: 35px;
+}
+
+.league-puesto {
+
+    min-width: 0;
+
+    text-align: center;
+}
+
+.league-puesto-medalla {
+
+    margin-bottom: 12px;
+
+    font-size: 35px;
+}
+
+.league-puesto-icono {
+
+    font-size: 30px;
+}
+
+.league-puesto h4 {
+
+    margin: 12px 0;
+
+    color: var(--equipo);
+
+    font-size: 17px;
+
+    overflow-wrap: anywhere;
+}
+
+.league-puesto > strong {
+
+    display: block;
+
+    margin-bottom: 15px;
+
+    color: #ffffff;
+
+    font-size: clamp(12px, 2vw, 19px);
+
+    overflow-wrap: anywhere;
+}
+
+.league-pedestal {
+
+    display: grid;
+    place-items: center;
+
+    background: linear-gradient(
+        180deg,
+        #525252,
+        #262626
+    );
+
+    border-top: 4px solid var(--equipo);
+    border-radius: 6px 6px 0 0;
+
+    color: #d4d4d4;
+
+    font-size: 55px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.puesto-1 .league-pedestal {
+
+    height: 150px;
+
+    background: linear-gradient(
+        180deg,
+        #ca8a04,
+        #713f12
+    );
+
+    color: #fef3c7;
+}
+
+.puesto-2 .league-pedestal {
+
+    height: 110px;
+}
+
+.puesto-3 .league-pedestal {
+
+    height: 75px;
+
+    background: linear-gradient(
+        180deg,
+        #9a3412,
+        #431407
+    );
+}
+
+
+/* GRAFICO DE BARRAS */
+
+.league-grafico-panel > p {
+
+    color: #a3a3a3;
+
+    font-size: 13px;
+}
+
+.league-barras {
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    margin: 30px 0;
+}
+
+.league-barra-info {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-bottom: 12px;
+}
+
+.league-barra-info strong {
+
+    color: #f5f5f5;
+
+    font-size: 14px;
+}
+
+.league-barra-info > span {
+
+    color: var(--equipo);
+
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.league-barra-fondo {
+
+    height: 25px;
+
+    overflow: hidden;
+
+    background: #292524;
+
+    border-radius: 4px;
+}
+
+.league-barra-relleno {
+
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        var(--equipo),
+        color-mix(
+            in srgb,
+            var(--equipo),
+            white 20%
+        )
+    );
+
+    border-radius: 4px;
+
+    transform-origin: left;
+
+    animation: league-barra 1s ease-out;
+}
+
+@keyframes league-barra {
+
+    from {
+
+        transform: scaleX(0);
+    }
+
+    to {
+
+        transform: scaleX(1);
+    }
+}
+
+.league-barra-fila > small {
+
+    display: block;
+
+    margin-top: 8px;
+
+    color: #a3a3a3;
+
+    font-size: 11px;
+}
+
+.league-total {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding: 20px;
+
+    background: #292524;
+
+    border: 1px solid #57534e;
+    border-radius: 7px;
+}
+
+.league-total span {
+
+    color: #a8a29e;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.league-total strong {
+
+    color: #ffffff;
+
+    font-size: 28px;
+}
+
+
+/* DISTRIBUCION PORCENTUAL */
+
+.league-cuotas-barra {
+
+    display: flex;
+
+    height: 40px;
+
+    overflow: hidden;
+
+    margin: 25px 0;
+
+    border-radius: 6px;
+}
+
+.league-cuotas-barra > div {
+
+    height: 100%;
+
+    transition: opacity .2s ease;
+}
+
+.league-cuotas-barra > div:hover {
+
+    opacity: .7;
+}
+
+.league-cuotas-leyenda {
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.league-cuotas-leyenda > div {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px;
+
+    background: #262626;
+
+    border-radius: 5px;
+}
+
+.league-cuotas-leyenda div > span {
+
+    flex-shrink: 0;
+
+    width: 12px;
+    height: 12px;
+
+    border-radius: 3px;
+}
+
+.league-cuotas-leyenda strong {
+
+    color: #e5e5e5;
+
+    font-size: 13px;
+}
+
+.league-cuotas-leyenda small {
+
+    margin-left: auto;
+
+    color: #d4d4d4;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* CONCLUSION EDUCATIVA */
+
+.league-aprendizaje {
+
+    border-color: #166534;
+
+    background: #052e162e;
+}
+
+.league-aprendizaje > div {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin: 20px 0;
+}
+
+.league-aprendizaje > div > span {
+
+    padding: 10px 14px;
+
+    background: #052e16;
+
+    border: 1px solid #166534;
+    border-radius: 5px;
+
+    color: #86efac;
+
+    font-family: monospace;
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+
+    .league-relaciones {
+
+        grid-template-columns: 1fr;
+    }
+
+    .league-flecha {
+
+        transform: rotate(90deg);
+    }
+
+    .league-competidores,
+    .league-pasos {
+
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .league-podio-panel,
+    .league-grafico-panel,
+    .league-cuotas-panel {
+
+        padding: 15px;
+    }
+
+    .league-podio {
+
+        gap: 6px;
+    }
+
+    .league-puesto h4 {
+
+        font-size: 12px;
+    }
+
+    .league-puesto-icono {
+
+        font-size: 24px;
+    }
+
+    .league-puesto-medalla {
+
+        font-size: 26px;
+    }
+
+    .league-boton {
+
+        width: 100%;
+    }
+
+    .league-subtitulo {
+
+        letter-spacing: 2px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .league-copa-final,
+    .league-barra-relleno {
+
+        animation: none;
+    }
+
+    .league-boton {
+
+        transition: none;
+    }
+}

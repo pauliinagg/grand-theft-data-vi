@@ -1,0 +1,935 @@
+
+:root {
+    --rosa: #ff329d;
+    --cian: #00e5ff;
+    --morado: #a855f7;
+    --dorado: #ffc857;
+    --fondo: #10091b;
+    --blanco: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--blanco);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* PORTADA */
+
+.pantalla-inicio {
+    position: relative;
+    min-height: 100dvh;
+    background-image: url("../assets/branding/PORTADA.webp");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(10, 4, 20, 0.98) 0%,
+        rgba(10, 4, 20, 0.65) 22%,
+        transparent 60%
+    );
+    pointer-events: none;
+}
+
+.etiqueta-educativa {
+    position: absolute;
+    top: 24px;
+    left: 30px;
+    padding: 10px 16px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(15, 8, 25, 0.75);
+    backdrop-filter: blur(10px);
+    border-radius: 6px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* MENÚ */
+
+.menu-inicio {
+    position: relative;
+    z-index: 1;
+    width: min(340px, 90%);
+    margin: 0 auto 65px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: var(--cian);
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.boton {
+    width: 100%;
+    padding: 16px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.principal {
+    border: 1px solid var(--rosa);
+    background: linear-gradient(110deg, #ed1689, #9236dc);
+    color: white;
+    box-shadow: 0 0 25px rgba(255, 50, 157, 0.35);
+}
+
+.secundario {
+    background: rgba(15, 8, 25, 0.85);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: white;
+}
+
+.boton:hover:not(:disabled) {
+    transform: translateY(-2px);
+    border-color: var(--cian);
+    box-shadow: 0 0 20px rgba(0,229,255,0.4);
+}
+
+.boton:focus-visible {
+    outline: 3px solid var(--cian);
+    outline-offset: 4px;
+}
+
+.boton:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* PIE DE PÁGINA */
+
+.footer-inicio {
+    position: absolute;
+    z-index: 1;
+    bottom: 20px;
+    left: 30px;
+    right: 30px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #b7adcb;
+}
+
+/* INTRODUCCIÓN */
+
+.pantalla-intro {
+    min-height: 100dvh;
+    background-image:
+        linear-gradient(transparent, rgba(10,4,20,0.8)),
+        url("../assets/escenarios/01_llegada_vice_city.webp");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 30px;
+}
+
+.dialogo {
+    width: min(700px, 100%);
+    padding: 30px;
+    background: rgba(15,8,25,0.94);
+    border: 1px solid var(--rosa);
+    border-radius: 12px;
+    line-height: 1.7;
+}
+
+.dialogo h1 {
+    color: var(--rosa);
+    margin-top: 8px;
+}
+
+.etiqueta {
+    color: var(--cian);
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+/* VENTANAS INFORMATIVAS */
+
+dialog {
+    width: min(480px, 90%);
+    padding: 30px;
+    background: #1c102d;
+    color: white;
+    border: 1px solid var(--rosa);
+    border-radius: 12px;
+    line-height: 1.7;
+}
+
+dialog h2 {
+    color: var(--rosa);
+}
+
+dialog::backdrop {
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(6px);
+}
+
+/* ADAPTACIÓN A MÓVILES */
+
+@media (max-width: 600px) {
+    .pantalla-inicio {
+        background-position: center top;
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+
+    .menu-inicio {
+        margin-bottom: 65px;
+    }
+
+    .etiqueta-educativa {
+        top: 10px;
+        left: 10px;
+        font-size: 9px;
+    }
+
+    .footer-inicio {
+        left: 12px;
+        right: 12px;
+        font-size: 8px;
+    }
+
+    .pantalla-intro {
+        padding: 15px;
+    }
+}
+
+/* =====================================
+   AJUSTES DEFINITIVOS DE LA PORTADA
+   ===================================== */
+
+.pantalla-inicio {
+    background-position: center center;
+    background-size: cover;
+}
+
+/* Degradado lateral para mejorar la lectura */
+
+.overlay {
+    background: linear-gradient(
+        to right,
+        rgba(10, 4, 20, 0.85) 0%,
+        rgba(10, 4, 20, 0.35) 22%,
+        transparent 40%
+    );
+}
+
+/* Menú inferior izquierdo */
+
+.menu-inicio {
+    width: 290px;
+    max-width: 90%;
+    margin: 0 0 75px 30px;
+    gap: 10px;
+}
+
+.menu-inicio .subtitulo {
+    text-align: left;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.menu-inicio .boton {
+    text-align: left;
+    padding: 15px 20px;
+    font-size: 13px;
+}
+
+.menu-inicio .secundario {
+    background: rgba(15, 8, 25, 0.85);
+    backdrop-filter: blur(8px);
+}
+
+/* Adaptación a pantallas pequeñas */
+
+@media (max-width: 768px) {
+    .pantalla-inicio {
+        background-size: contain;
+        background-position: center top;
+        background-repeat: no-repeat;
+    }
+
+    .overlay {
+        background: linear-gradient(
+            to top,
+            #10091b 15%,
+            transparent 70%
+        );
+    }
+
+    .menu-inicio {
+        width: min(340px, 90%);
+        margin: 0 auto 65px;
+    }
+
+    .menu-inicio .boton,
+    .menu-inicio .subtitulo {
+        text-align: center;
+    }
+}
+
+
+/* ======================================
+   HUD DEL JUGADOR
+   ====================================== */
+
+.hud {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 14px 25px;
+
+    background: rgba(12, 6, 22, 0.94);
+    border-bottom: 1px solid #ff329d;
+    backdrop-filter: blur(15px);
+}
+
+.hud-identidad,
+.hud-estadisticas {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.hud-logo {
+    font-size: 30px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.hud-logo strong {
+    color: var(--rosa);
+}
+
+#hud-nivel {
+    display: block;
+    font-size: 11px;
+    color: var(--cian);
+    letter-spacing: 2px;
+}
+
+#hud-rango {
+    display: block;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.hud-dinero small,
+.hud-experiencia small {
+    display: block;
+    color: #b7adcb;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.hud-dinero strong {
+    color: #00ff9d;
+    font-size: 25px;
+}
+
+.barra-xp {
+    width: 140px;
+    height: 7px;
+    border-radius: 20px;
+    background: #392747;
+    overflow: hidden;
+}
+
+#barra-xp-relleno {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(
+        90deg, var(--morado), var(--rosa)
+    );
+    transition: width 0.4s;
+}
+
+.boton-hud {
+    padding: 10px 15px;
+    background: #21152e;
+    color: white;
+    border: 1px solid #62516e;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* ======================================
+   ESCENARIOS
+   ====================================== */
+
+.escenario {
+    position: relative;
+    min-height: 100dvh;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 120px 40px 40px;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.escenario-aeropuerto {
+    background-image:
+        linear-gradient(
+            to top,
+            rgba(10,4,20,0.65),
+            transparent 70%
+        ),
+        url("../assets/escenarios/01_llegada_vice_city.webp");
+}
+
+.escenario-apartamento {
+    background-image:
+        linear-gradient(
+            to top,
+            rgba(10,4,20,0.65),
+            transparent 70%
+        ),
+        url("../assets/escenarios/02_apartamento_inicial.webp");
+}
+
+.ubicacion {
+    position: absolute;
+    top: 100px;
+    left: 40px;
+    padding: 10px 18px;
+    background: rgba(10,4,20,0.85);
+    border-left: 3px solid var(--rosa);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.escenario .dialogo {
+    max-width: 580px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 15px 50px #0006;
+}
+
+.escenario .dialogo h1 {
+    font-size: clamp(26px, 4vw, 38px);
+}
+
+.escenario .dialogo p {
+    color: #ded7e7;
+    font-size: 15px;
+}
+
+.inventario-inicial {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.inventario-inicial div {
+    padding: 14px 5px;
+    text-align: center;
+    background: #2a193b;
+    border: 1px solid #513560;
+    border-radius: 8px;
+}
+
+.inventario-inicial span,
+.inventario-inicial strong,
+.inventario-inicial small {
+    display: block;
+}
+
+.inventario-inicial span {
+    font-size: 25px;
+}
+
+.inventario-inicial strong {
+    color: var(--cian);
+    font-size: 19px;
+}
+
+.inventario-inicial small {
+    font-size: 10px;
+    color: #c9bdd5;
+}
+
+
+/* ======================================
+   MENSAJE DE LUCÍA
+   ====================================== */
+
+.mensaje-telefono {
+    width: min(390px, 92vw);
+    max-height: 90dvh;
+    overflow-y: auto;
+    border: 5px solid #3c3048;
+    border-radius: 30px;
+    padding: 20px;
+    background: #100d18;
+}
+
+.telefono-cabecera {
+    display: flex;
+    justify-content: space-between;
+    color: var(--cian);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.contacto {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #44334f;
+}
+
+.contacto img {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--rosa);
+}
+
+.contacto strong,
+.contacto small {
+    display: block;
+}
+
+.contacto small {
+    color: #b7adcb;
+}
+
+.burbuja-mensaje {
+    background: #2b1d3b;
+    padding: 14px;
+    border-radius: 4px 15px 15px 15px;
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.recompensa-mensaje {
+    margin: 20px 0;
+    padding: 15px;
+    background: #261331;
+    border: 1px solid var(--rosa);
+    border-radius: 8px;
+}
+
+.recompensa-mensaje span {
+    color: var(--rosa);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.recompensa-mensaje h3 {
+    margin: 6px 0;
+}
+
+.recompensa-mensaje p {
+    margin: 0;
+    color: var(--dorado);
+    font-size: 13px;
+}
+
+
+/* ======================================
+   MAPA
+   ====================================== */
+
+.pantalla-mapa {
+    min-height: 100dvh;
+    padding: 100px 25px 30px;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at center,
+        #301440,
+        #10091b
+    );
+}
+
+.mapa-cabecera h1 {
+    margin: 8px 0;
+    color: var(--rosa);
+    font-size: 42px;
+    letter-spacing: 5px;
+}
+
+.mapa-ciudad {
+    display: block;
+    width: min(1100px, 100%);
+    margin: 20px auto;
+    border: 1px solid #a855f7;
+    border-radius: 12px;
+}
+
+.pantalla-mapa > .boton {
+    max-width: 350px;
+}
+
+
+/* ======================================
+   RESPONSIVE
+   ====================================== */
+
+@media (max-width: 768px) {
+
+    .hud {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .hud-identidad,
+    .hud-estadisticas {
+        gap: 10px;
+    }
+
+    .hud-logo {
+        font-size: 20px;
+    }
+
+    #hud-rango {
+        font-size: 10px;
+    }
+
+    .hud-dinero strong {
+        font-size: 18px;
+    }
+
+    .barra-xp {
+        width: 65px;
+    }
+
+    .escenario {
+        padding: 145px 15px 20px;
+    }
+
+    .ubicacion {
+        left: 15px;
+        font-size: 9px;
+    }
+
+    .escenario .dialogo {
+        padding: 20px;
+    }
+
+    .inventario-inicial {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pantalla-mapa {
+        padding: 110px 15px 20px;
+    }
+}
+
+/* ======================================
+   MAPA INTERACTIVO
+   ====================================== */
+
+.mapa-contenedor {
+    position: relative;
+    width: min(1200px, 100%);
+    margin: 20px auto;
+    border: 1px solid var(--morado);
+    border-radius: 12px;
+    box-shadow: 0 0 35px #a855f733;
+    isolation: isolate;
+}
+
+.mapa-contenedor .mapa-ciudad {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border: none;
+    border-radius: 11px;
+}
+
+
+/* MARCADORES INTERACTIVOS */
+
+.punto-mapa {
+    position: absolute;
+
+    left: var(--x);
+    top: var(--y);
+
+    transform: translate(-50%, -50%);
+
+    width: 5.2%;
+    aspect-ratio: 1;
+
+    padding: 0;
+
+    border: 2px solid transparent;
+    border-radius: 50%;
+
+    background: transparent;
+
+    cursor: pointer;
+    z-index: 2;
+
+    transition:
+        box-shadow 0.25s,
+        background 0.25s,
+        border-color 0.25s;
+}
+
+.punto-mapa:hover,
+.punto-mapa:focus-visible {
+    border-color: var(--cian);
+    background: #00e5ff22;
+    box-shadow: 0 0 25px var(--cian);
+    outline: none;
+    z-index: 5;
+}
+
+
+/* NOMBRE DE LA LOCALIZACIÓN */
+
+.nombre-punto {
+    position: absolute;
+
+    bottom: calc(100% + 10px);
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    padding: 9px 13px;
+
+    color: white;
+    background: #10091bf2;
+
+    border: 1px solid var(--cian);
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transition: opacity 0.2s;
+}
+
+.punto-mapa:hover .nombre-punto,
+.punto-mapa:focus-visible .nombre-punto {
+    opacity: 1;
+}
+
+
+/* LOCALIZACIONES DISPONIBLES */
+
+.punto-mapa.disponible {
+    border-color: #00e5ff88;
+    box-shadow: 0 0 12px #00e5ff66;
+}
+
+
+/* LOCALIZACIONES BLOQUEADAS */
+
+.punto-mapa.bloqueado {
+    background: #0008;
+    border-color: #b7adcb;
+}
+
+.punto-mapa.bloqueado::after {
+    content: "🔒";
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    font-size: clamp(10px, 2vw, 22px);
+}
+
+.punto-mapa.bloqueado:hover {
+    border-color: #ff6262;
+    box-shadow: 0 0 15px #ff6262;
+}
+
+
+/* MISIÓN ACTIVA */
+
+.punto-mapa.activo {
+    border-color: var(--rosa);
+    animation: pulso-mision 1.8s infinite;
+}
+
+@keyframes pulso-mision {
+
+    0%, 100% {
+        box-shadow: 0 0 8px #ff329d;
+    }
+
+    50% {
+        box-shadow:
+            0 0 20px #ff329d,
+            0 0 40px #ff329d88;
+    }
+}
+
+
+/* LEYENDA */
+
+.leyenda-estados {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    margin: 20px 0;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.estado-disponible {
+    color: var(--cian);
+}
+
+.estado-activo {
+    color: var(--rosa);
+}
+
+.estado-bloqueado {
+    color: #b7adcb;
+}
+
+
+/* MISIÓN ACTUAL */
+
+.mapa-mision-activa {
+    width: min(600px, 100%);
+
+    margin: 25px auto;
+    padding: 20px;
+
+    background: #21122f;
+
+    border: 1px solid var(--rosa);
+    border-radius: 10px;
+
+    text-align: left;
+}
+
+.mapa-mision-activa h2 {
+    margin: 10px 0;
+}
+
+.mapa-mision-activa p {
+    margin: 0;
+    color: #c9bdd5;
+}
+
+
+/* ======================================
+   ESCENARIOS DINÁMICOS
+   ====================================== */
+
+.escenario-localizacion {
+    background-size: cover;
+    background-position: center;
+}
+
+.contacto-localizacion {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.contacto-localizacion img {
+    width: 85px;
+    height: 85px;
+
+    object-fit: cover;
+
+    border: 2px solid var(--rosa);
+    border-radius: 50%;
+}
+
+.contacto-localizacion h1 {
+    margin: 8px 0;
+}
+
+.acciones-localizacion {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .punto-mapa {
+        width: 6%;
+    }
+
+    .nombre-punto {
+        font-size: 10px;
+        padding: 5px 8px;
+    }
+
+    .contacto-localizacion img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .leyenda-estados {
+        gap: 12px;
+        font-size: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .punto-mapa.activo {
+        animation: none;
+        box-shadow: 0 0 15px var(--rosa);
+    }
+}

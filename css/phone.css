@@ -1,0 +1,383 @@
+
+/* ======================================
+   GRAND THEFT DATA VI
+   TELÉFONO MÓVIL
+   ====================================== */
+
+.telefono {
+    position: fixed;
+    inset: auto 25px 20px auto;
+    margin: 0;
+
+    width: min(350px, 94vw);
+    height: min(680px, 94dvh);
+    max-height: 94dvh;
+
+    padding: 18px 14px 35px;
+
+    color: white;
+    background: #100d18;
+
+    border: 6px solid #494052;
+    border-radius: 38px;
+
+    overflow-y: auto;
+
+    box-shadow:
+        0 0 0 2px #15101d,
+        0 20px 70px #000b;
+}
+
+.telefono::backdrop {
+    background: #0006;
+    backdrop-filter: blur(3px);
+}
+
+
+/* BARRA DE ESTADO */
+
+.telefono-status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    font-size: 11px;
+    padding: 0 8px;
+    margin-bottom: 20px;
+}
+
+.telefono-camara {
+    width: 75px;
+    height: 20px;
+    background: black;
+    border-radius: 20px;
+}
+
+.telefono-cerrar {
+    display: block;
+    margin: 0 0 8px auto;
+
+    width: 28px;
+    height: 28px;
+
+    color: white;
+    background: #35273f;
+    border: none;
+    border-radius: 50%;
+
+    cursor: pointer;
+    font-size: 20px;
+}
+
+
+/* ESCRITORIO */
+
+.telefono-home {
+    min-height: 470px;
+    padding: 15px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 20%,
+            #ff329d66,
+            transparent 55%
+        ),
+        linear-gradient(
+            160deg,
+            #4b1b66,
+            #10091b 70%
+        );
+
+    border-radius: 20px;
+}
+
+.telefono-marca {
+    text-align: center;
+    padding: 35px 0;
+}
+
+.telefono-marca span {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.telefono-marca h2 {
+    color: var(--rosa);
+    font-size: 32px;
+    font-style: italic;
+    margin: 8px 0;
+    text-shadow: 0 0 20px #ff329d88;
+}
+
+.telefono-marca small {
+    color: #ddd0eb;
+}
+
+
+/* ICONOS DE LAS APLICACIONES */
+
+.telefono-apps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px 10px;
+}
+
+.telefono-apps button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: white;
+
+    cursor: pointer;
+}
+
+.app-icono {
+    display: grid;
+    place-items: center;
+
+    width: 62px;
+    height: 62px;
+
+    border-radius: 18px;
+    font-size: 29px;
+
+    box-shadow: 0 5px 15px #0005;
+    transition: transform 0.2s;
+}
+
+.telefono-apps button:hover .app-icono {
+    transform: translateY(-4px);
+}
+
+.app-mensajes {
+    background: linear-gradient(135deg,#29d890,#087449);
+}
+
+.app-banco {
+    background: linear-gradient(135deg,#e9bf55,#80601b);
+}
+
+.app-gps {
+    background: linear-gradient(135deg,#38bdf8,#1648b5);
+}
+
+.app-sqlpedia {
+    background: linear-gradient(135deg,#c084fc,#6d28d9);
+}
+
+.app-garaje {
+    background: linear-gradient(135deg,#fb7185,#be123c);
+}
+
+.app-perfil {
+    background: linear-gradient(135deg,#f472b6,#a21caf);
+}
+
+.telefono-apps small {
+    font-size: 11px;
+}
+
+
+/* INTERIOR DE LAS APLICACIONES */
+
+.telefono-app-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    border-bottom: 1px solid #392c47;
+    margin-bottom: 15px;
+}
+
+.telefono-app-cabecera h2 {
+    font-size: 20px;
+    color: var(--rosa);
+}
+
+#telefono-atras {
+    color: var(--cian);
+    background: transparent;
+    border: none;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+#telefono-app-contenido {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.phone-card {
+    padding: 15px;
+    margin-bottom: 12px;
+
+    background: #241a32;
+    border: 1px solid #463456;
+    border-radius: 10px;
+}
+
+.phone-card h3 {
+    margin: 5px 0;
+    color: var(--cian);
+}
+
+.phone-card p {
+    margin: 6px 0;
+    color: #d3c7df;
+}
+
+.phone-card small {
+    color: #b7adcb;
+}
+
+.phone-fila {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding: 12px 0;
+    border-bottom: 1px solid #392c47;
+}
+
+.phone-contacto {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.phone-contacto img {
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 2px solid var(--rosa);
+}
+
+.phone-accion {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+
+    background: #39214d;
+    border: 1px solid var(--morado);
+    border-radius: 7px;
+
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.phone-accion:hover {
+    border-color: var(--cian);
+}
+
+.phone-saldo {
+    padding: 20px;
+    margin-bottom: 20px;
+
+    background: linear-gradient(
+        135deg,
+        #252c43,
+        #171222
+    );
+
+    border: 1px solid var(--dorado);
+    border-radius: 14px;
+}
+
+.phone-saldo strong {
+    display: block;
+    font-size: 32px;
+    color: #00ff9d;
+    margin: 15px 0;
+}
+
+.phone-saldo small {
+    color: var(--dorado);
+}
+
+.phone-bloqueado {
+    opacity: 0.6;
+}
+
+
+/* BOTÓN INFERIOR */
+
+.telefono-inicio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    height: 25px;
+
+    margin-top: 15px;
+
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.telefono-inicio span {
+    width: 105px;
+    height: 5px;
+    background: #b7adcb;
+    border-radius: 10px;
+}
+
+.telefono button:focus-visible {
+    outline: 2px solid var(--cian);
+    outline-offset: 3px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .telefono {
+        inset: auto;
+        margin: auto;
+    }
+
+    #btn-telefono {
+        font-size: 10px;
+        padding: 8px;
+    }
+
+    .hud {
+        flex-wrap: wrap;
+    }
+
+    .hud-estadisticas {
+        flex-wrap: wrap;
+    }
+}
+
+/* ==========================================
+   NUEVAS APLICACIONES DEL TELEFONO
+   ========================================== */
+
+.app-tienda {
+    background: linear-gradient(
+        135deg,
+        #ff329d,
+        #9d174d
+    );
+}
+
+.app-propiedades {
+    background: linear-gradient(
+        135deg,
+        #fbbf24,
+        #92400e
+    );
+}

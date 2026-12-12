@@ -1,0 +1,303 @@
+
+/* ==========================================
+   VICE CITY LIFESTYLE
+   ========================================== */
+
+.economy {
+    color: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.economy-cabecera {
+    position: relative;
+    overflow: hidden;
+    padding: 24px 18px;
+    border-radius: 18px;
+    border: 1px solid #ff329d55;
+    background:
+        radial-gradient(
+            ellipse at top right,
+            #ff329d30,
+            transparent 65%
+        ),
+        linear-gradient(
+            135deg,
+            #261039,
+            #10091b
+        );
+}
+
+.economy-cabecera > small {
+    color: #ff329d;
+    font-weight: 800;
+    letter-spacing: 4px;
+    font-size: 10px;
+}
+
+.economy-cabecera h2 {
+    margin: 8px 0;
+    font-size: 29px;
+    font-style: italic;
+    font-weight: 900;
+    letter-spacing: -1px;
+    color: #ffffff;
+}
+
+.economy-cabecera p {
+    color: #b6a8c9;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.economy-saldo {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    background: #08050dcc;
+    border: 1px solid #ffffff15;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.economy-saldo span {
+    font-size: 11px;
+    color: #b6a8c9;
+}
+
+.economy-saldo strong {
+    color: #00ff9d;
+    font-size: 28px;
+    font-weight: 900;
+}
+
+.economy-seccion {
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 800;
+    color: #c4b5fd;
+    margin: 8px 0 0;
+}
+
+.economy-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+}
+
+.economy-producto {
+    background: #14101d;
+    border: 1px solid #ffffff14;
+    border-radius: 15px;
+    overflow: hidden;
+    transition:
+        border-color 0.2s,
+        transform 0.2s;
+}
+
+.economy-producto:hover {
+    border-color: #ff329d88;
+}
+
+.economy-imagen {
+    display: block;
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    background: #0c0812;
+}
+
+.economy-imagen[hidden] {
+    display: none;
+}
+
+.economy-producto-info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.economy-etiqueta {
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    color: #ff329d;
+}
+
+.economy-producto h3 {
+    margin: 0;
+    font-size: 17px;
+    color: #f8fafc;
+}
+
+.economy-producto p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #a9a0b6;
+    margin: 0;
+}
+
+.economy-precio {
+    color: #ffc857;
+    font-size: 19px;
+    font-weight: 900;
+}
+
+.economy-boton {
+    width: 100%;
+    padding: 12px 10px;
+    border: 1px solid #ff329d;
+    border-radius: 8px;
+    background: linear-gradient(
+        135deg,
+        #a41469,
+        #6927a5
+    );
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: filter 0.2s;
+}
+
+.economy-boton:hover:not(:disabled) {
+    filter: brightness(1.25);
+}
+
+.economy-boton:disabled {
+    cursor: not-allowed;
+    background: #201a29;
+    border-color: #ffffff15;
+    color: #a49bad;
+}
+
+.economy-boton:focus-visible {
+    outline: 2px solid #00e5ff;
+    outline-offset: 3px;
+}
+
+.economy-aviso {
+    font-size: 12px;
+    color: #00ff9d;
+    line-height: 1.5;
+}
+
+.economy-aviso:empty {
+    display: none;
+}
+
+.economy-adquirido {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #00ff9d;
+    font-weight: 800;
+}
+
+.economy-nota {
+    padding: 12px;
+    border-left: 2px solid #a855f7;
+    background: #a855f710;
+    color: #b6a8c9;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.economy-vacio {
+    background: #14101d;
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 18px;
+}
+
+.economy-vacio h3 {
+    margin: 15px 10px 8px;
+    color: #ffffff;
+}
+
+.economy-vacio p {
+    font-size: 12px;
+    color: #b6a8c9;
+    padding: 0 15px;
+}
+
+
+/* ==========================================
+   MAZE DATA BANK
+   ========================================== */
+
+.economy-bank {
+    border-color: #00ff9d44;
+    background:
+        radial-gradient(
+            ellipse at top right,
+            #00ff9d22,
+            transparent 65%
+        ),
+        linear-gradient(
+            135deg,
+            #10271e,
+            #080e10
+        );
+}
+
+.economy-bank > small {
+    color: #00ff9d;
+}
+
+.economy-bank h2 {
+    font-size: 23px;
+    font-style: normal;
+}
+
+.economy-estadisticas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.economy-estadisticas > div {
+    padding: 14px 10px;
+    border: 1px solid #ffffff12;
+    background: #14101d;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.economy-estadisticas small {
+    color: #a9a0b6;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.economy-estadisticas strong {
+    font-size: 19px;
+}
+
+.economy-positivo {
+    color: #00ff9d;
+}
+
+.economy-negativo {
+    color: #fb7185;
+}
+
+.economy-movimiento {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 10px;
+    border-bottom: 1px solid #ffffff12;
+    font-size: 12px;
+}
+
+.economy-movimiento strong {
+    white-space: nowrap;
+}
