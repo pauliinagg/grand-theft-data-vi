@@ -282,7 +282,7 @@ VictoriaGame.retos[1] = {
         INSERT INTO garaje
             (id_jugador, id_vehiculo, color)
         VALUES
-            (1, 5, 'Negro');
+            (1, 5, 'Amarillo');
     `,
 
     requisitos: [
@@ -492,7 +492,7 @@ Object.assign(VictoriaGame, {
                         de bienvenida. Solo tienes que
                         registrarlo correctamente en
                         nuestro sistema de gestión.
-                        Y una cosa más: lo quiero en negro.
+                        Conserva su color amarillo original.
                     </p>
 
                 </div>
@@ -569,8 +569,8 @@ Object.assign(VictoriaGame, {
                             <div>
                                 <span>Color solicitado</span>
                                 <strong>
-                                    <i class="ve-color-negro"></i>
-                                    Negro
+                                    <i class="ve-color-amarillo"></i>
+                                    Amarillo
                                 </strong>
                             </div>
 
@@ -617,7 +617,7 @@ Object.assign(VictoriaGame, {
 
                     <div>
                         <small>color</small>
-                        <strong>Negro</strong>
+                        <strong>Amarillo</strong>
                     </div>
 
                 </div>
@@ -748,7 +748,7 @@ Object.assign(VictoriaGame, {
 
                     <div>
                         <small>COLOR REGISTRADO</small>
-                        <strong>Negro</strong>
+                        <strong>Amarillo</strong>
                     </div>
 
                     <div>

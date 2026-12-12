@@ -1,0 +1,23 @@
+/* 19.20: cinematic motion without blocking gameplay */
+.pantalla-inicio:not([hidden]) .menu-inicio {animation:gtd-enter .65s ease-out both;}
+.pantalla-inicio:not([hidden]) .etiqueta-educativa {animation:gtd-enter .8s ease-out both;}
+.pantalla-inicio:not([hidden]) .overlay {animation:gtd-neon 5s ease-in-out infinite alternate;}
+.gtd-scene-enter {animation:gtd-scene .55s ease-out both;}
+.gtd-scene-enter .dialogo {animation:gtd-enter .65s ease-out both;}
+.gtd-scene-enter .gtd-personaje:not([hidden]) {animation:gtd-character .7s ease-out both;}
+.gtd-mission-enter {animation:gtd-enter .45s ease-out both;}
+.gtd-chat-bubble {animation:gtd-enter .3s ease-out both;}
+.gtd-chat-bubble:nth-child(2) {animation-delay:.12s;}
+.gtd-chat-bubble:nth-child(3) {animation-delay:.24s;}
+.gtd-reward-pulse {animation:gtd-reward .65s ease-out;}
+.punto-mapa.disponible {transition:box-shadow .3s,background .3s,border-color .3s;}
+.punto-mapa.gtd-unlocked {animation:gtd-unlock 1s ease-out 2;}
+.gtd-gym .nombre-punto {opacity:0;}
+.gtd-gym:hover .nombre-punto,.gtd-gym:focus-visible .nombre-punto {opacity:1;}
+@keyframes gtd-enter {from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes gtd-scene {from{opacity:.35}to{opacity:1}}
+@keyframes gtd-character {from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:translateX(0)}}
+@keyframes gtd-neon {from{opacity:.85}to{opacity:1}}
+@keyframes gtd-reward {0%,100%{transform:scale(1)}40%{transform:scale(1.12);color:#ffc857;text-shadow:0 0 15px #ffc857}}
+@keyframes gtd-unlock {0%,100%{box-shadow:0 0 12px #00e5ff66}50%{box-shadow:0 0 28px 8px #ffc857}}
+@media(prefers-reduced-motion:reduce){.pantalla-inicio:not([hidden]) .menu-inicio,.pantalla-inicio:not([hidden]) .etiqueta-educativa,.pantalla-inicio:not([hidden]) .overlay,.gtd-scene-enter,.gtd-scene-enter .dialogo,.gtd-scene-enter .gtd-personaje,.gtd-mission-enter,.gtd-chat-bubble,.gtd-reward-pulse,.punto-mapa.gtd-unlocked{animation:none!important}}

@@ -583,6 +583,9 @@ function abrirLocalizacion(destino) {
                 "Completa la misión de Dante para " +
                 "desbloquear Victoria Enterprises.",
 
+            gimnasio:
+                "Completa la transacción del reto 5 de Victoria para desbloquear tu gimnasio.",
+
             mansion:
                 "Completa las tres misiones principales " +
                 "para conseguir tu mansión."

@@ -11,13 +11,13 @@
         : disponible(destino);
     const punto = document.createElement('button');
     punto.className = 'punto-mapa gtd-gym'; punto.dataset.destino = 'gimnasio';
-    punto.style.cssText = '--x:44%;--y:65%';
+    punto.style.cssText = '--x:70.1%;--y:51%';
     punto.innerHTML = '<span class="nombre-punto">Old Gym Vice City</span>';
-    punto.hidden = true;
+    punto.hidden = false;
     punto.addEventListener('click', () => abrirLocalizacion('gimnasio'));
     document.querySelector('.mapa-contenedor').append(punto);
     const mapaOriginal = actualizarMapa;
-    actualizarMapa = function() { punto.hidden = !destinoDisponible('gimnasio'); return mapaOriginal(); };
+    actualizarMapa = function() { punto.hidden = Boolean(Integration.modoPractica); return mapaOriginal(); };
 
     // El catálogo no contiene distritos: se consultan aparte, sin alterar el reto.
     const catalogo = DanteGame.mostrarCatalogo;
