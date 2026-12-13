@@ -1,0 +1,10 @@
+.gtd-audio{position:fixed;inset:0;margin:auto;width:min(400px,90vw);background:#130d24;color:#fff;border:1px solid #ff329d;border-radius:18px;padding:24px;box-shadow:0 0 35px #ff329d44}.gtd-audio::backdrop{background:#080612cc}.gtd-audio label{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 0}.gtd-audio input{accent-color:#ff329d}.gtd-audio-button{cursor:pointer;color:#fff;background:#281a3c;border:1px solid #a855f7;border-radius:8px;padding:9px 12px}.gtd-audio h2{color:#ff80c8;font-size:1.2rem}
+
+#pantalla-localizacion.gtd-garage-compact{padding:110px 20px 16px;}
+#pantalla-localizacion.gtd-garage-compact .dialogo{width:min(310px,100%);padding:12px 15px;border-radius:12px;background:rgba(15,9,26,.88);}
+#pantalla-localizacion.gtd-garage-compact .dialogo h1{font-size:19px;margin:4px 0;}
+#pantalla-localizacion.gtd-garage-compact .dialogo p{font-size:12px;line-height:1.35;margin:5px 0 9px;}
+#pantalla-localizacion.gtd-garage-compact .acciones-localizacion{gap:6px;}
+#pantalla-localizacion.gtd-garage-compact .acciones-localizacion .boton{padding:8px 10px;font-size:11px;min-height:32px;}
+
+.drive-preview{display:flex;align-items:center;gap:12px;flex:1;min-width:120px;color:#fff;font-size:12px}.drive-preview img{width:120px;height:70px;object-fit:contain}.gtd-car-icon{width:48px;height:32px;object-fit:contain;vertical-align:middle}.app-icono .gtd-car-icon{width:100%;height:100%;padding:3px;box-sizing:border-box}

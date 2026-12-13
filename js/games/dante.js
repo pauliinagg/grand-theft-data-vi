@@ -267,7 +267,7 @@ const DanteGame = {
 
                     <div class="dante-criterio">
 
-                        <span>🏎️</span>
+                        <span><img class="gtd-car-icon" src="assets/vehiculos/lamborghini.png" alt="Deportivo"></span>
 
                         <small>VELOCIDAD MÁXIMA</small>
 
