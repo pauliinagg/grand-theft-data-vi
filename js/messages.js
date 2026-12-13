@@ -79,7 +79,8 @@
         Phone.contenido.innerHTML=`<div class="gtd-chat-header"><img src="${avatar(c)}" alt=""><div><strong>${c.nombre}</strong><small>${c.empresa}</small></div></div><div class="gtd-chat-history">${lista.map(m=>`<div class="gtd-chat-bubble">${m.texto}</div>`).join('')}</div><button class="phone-accion" id="gtd-chat-visit">${id==='lucia'&&!partida.mensajeLuciaLeido?'ACEPTAR ENCARGO':'VISITAR LOCALIZACIÓN'} →</button>`;
         document.getElementById('gtd-chat-visit').onclick=()=>{
             Phone.cerrar();
-            if (id==='lucia'&&!partida.mensajeLuciaLeido) { partida.mensajeLuciaLeido=true; Progress.guardar(partida); mostrarPantalla('mapa'); }
+            if (Integration.modoPractica) { partida.introPracticaAceptada=true; Progress.guardar(partida); abrirLocalizacion(id); }
+            else if (id==='lucia'&&!partida.mensajeLuciaLeido) { partida.mensajeLuciaLeido=true; Progress.guardar(partida); mostrarPantalla('mapa'); }
             else abrirLocalizacion(id);
         };
     }

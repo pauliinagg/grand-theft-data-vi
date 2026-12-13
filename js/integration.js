@@ -453,7 +453,12 @@ const Integration = {
 
             abrirLocalizacion(this.misionDirecta);
 
-            Missions.abrir(this.misionDirecta);
+            // Abrir el mensaje antes de iniciar los retos.
+            if (!partida.retosCompletados.length && !partida.introPracticaAceptada) {
+                Phone.abrir();
+                Phone.abrirApp("mensajes");
+                Phone.contenido.querySelector(`[data-chat="${this.misionDirecta}"]`)?.click();
+            }
 
         } catch (error) {
 
